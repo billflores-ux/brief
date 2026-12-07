@@ -1,0 +1,1172 @@
+{
+ "updated": "2026-12-07T23:35+00:00",
+ "stories": [
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 7",
+   "head": "Congress has until Dec. 11 to keep the government funded",
+   "body": [
+    "Federal funding runs out Dec. 11 unless Congress passes spending bills or another stopgap, according to Newsweek. A stopgap signed Sept. 2 is what keeps agencies funded until then, and Congress has passed none of its 12 annual spending bills.",
+    "Lawmakers are discussing another short-term measure. Senate Majority Leader John Thune says keeping the government open and paying federal workers are priorities. Sen. Van Hollen said Congress should stop funding the Iran war.",
+    "Newsweek says prediction markets do not expect a shutdown this month, and that Democrats take control of both chambers in January after their midterm wins."
+   ],
+   "chips": [
+    [
+     "out",
+     "Newsweek",
+     "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+    ],
+    [
+     "out",
+     "IBTimes",
+     "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    ],
+    [
+     "out",
+     "Bloomberg Government",
+     "https://news.bgov.com/bloomberg-government-news/congress-returns-for-two-week-funding-sprint-shutdown-tracker"
+    ]
+   ],
+   "note": "Not checked: the bill text on congress.gov.",
+   "ts": 1796686503,
+   "auto": false
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 3",
+   "head": "Trump signs the American Affordability and Jobs Act",
+   "body": [
+    "The White House posted video of President Trump signing the Bipartisan American Affordability and Jobs Act into law on Dec. 3, and a second video the same day on permitting reform.",
+    "KJZZ reports Hopi leaders worry the new law’s federal permitting overhaul could threaten Chaco Canyon and other ancestral sites, and say it would undercut tribal sovereignty. Arizona Mirror reported Dec. 1 that the House cleared a bill to streamline federal environmental permitting."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House video",
+     "https://www.whitehouse.gov/videos/president-trump-signs-the-bipartisan-american-affordability-and-jobs-act-into-law"
+    ],
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/indigenous-affairs/2026-12-05/hopi-leaders-worry-federal-permitting-overhaul-could-threaten-chaco-canyon-and-other-ancestral-sites"
+    ],
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "I have not read the bill text. The White House pages gave titles only.",
+   "ts": 1796686443,
+   "auto": false
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 3–4",
+   "head": "Trump grants 63 pardons and commutations",
+   "body": [
+    "The 63 pardons and commutations Trump signed Thursday cover people convicted on drug charges and Clean Air Act violations, the White House said, according to the Associated Press. The AP headline says that outpaces his first-term clemencies.",
+    "The AP also reports Trump said he spoke with incoming House Speaker Hakeem Jeffries this week."
+   ],
+   "chips": [
+    [
+     "out",
+     "AP (via AJC)",
+     "https://www.ajc.com/news/2026/12/the-latest-trump-signs-63-pardons-and-commutations-outpacing-his-first-term-clemencies/"
+    ]
+   ],
+   "ts": 1796686383,
+   "auto": false
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 1–3",
+   "head": "Senators press Nvidia’s Jensen Huang on China chip exports",
+   "body": [
+    "Nvidia CEO Jensen Huang testified on Capitol Hill on Dec. 1, according to a White House pool report.",
+    "Lawmakers said Wednesday that interviews with Huang and the company’s top lawyer revealed conflicting accounts of Nvidia’s export-control procedures and China-related security practices, per a Reuters summary. Arizona Mirror’s headline says the China chip probe is widening."
+   ],
+   "chips": [
+    [
+     "out",
+     "Reuters summary (Devdiscourse)",
+     "https://www.devdiscourse.com/article/international/4016650-reuters-us-domestic-news-summary"
+    ],
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline and summary lines only.",
+   "ts": 1796686323,
+   "auto": false
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics · Courts",
+   "time": "Dec. 2",
+   "head": "Supreme Court appears split over AR-15 bans",
+   "body": [
+    "Arizona Mirror, a States Newsroom outlet, reports the justices appeared divided over bans on AR-15 rifles in a major gun-rights case.",
+    "No ruling was reported in the headline I saw."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror (States Newsroom)",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline only. I have not read the article.",
+   "ts": 1796686263,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News · Science",
+   "time": "Dec. 7",
+   "head": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+   "body": [
+    "NASA planned to unveil the first images from the Roman telescope at 3:30 p.m. Eastern today, Dec. 7, in a live stream from the American Geophysical Union meeting in San Francisco, according to NASA.",
+    "NASA says each pixel in one of the select first images represents a unique piece of the cosmos, and the public can claim one."
+   ],
+   "chips": [
+    [
+     "off",
+     "NASA",
+     "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+    ],
+    [
+     "off",
+     "NASA Goddard",
+     "https://svs.gsfc.nasa.gov/15123"
+    ]
+   ],
+   "note": "I read NASA’s announcement of the release. I have not seen the images or what NASA said about them.",
+   "ts": 1796686203,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 4",
+   "head": "Supreme Court to weigh deporting immigrants to countries they have never been to",
+   "body": [
+    "The Supreme Court will consider the Trump administration’s policy of deporting immigrants to third countries, according to States Newsroom reporter Ariana Figueroa."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror (States Newsroom)",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline and one-line summary only.",
+   "ts": 1796686143,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News · Courts",
+   "time": "Dec. 4",
+   "head": "John Bolton’s sentencing hearing begins",
+   "body": [
+    "A sentencing hearing began Friday in Greenbelt, Maryland, for John Bolton, Trump’s former national security adviser. He pleaded guilty to sending classified information to relatives, a crime prosecutors called a reckless threat to national security, according to the AP."
+   ],
+   "chips": [
+    [
+     "out",
+     "AP (via MyNorthwest)",
+     "https://mynorthwest.com/?p=4308081"
+    ]
+   ],
+   "note": "I did not find the sentence.",
+   "ts": 1796686083,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News · Travel",
+   "time": "Dec. 3",
+   "head": "Senate panel criticizes Transportation secretary over November flight freeze",
+   "body": [
+    "A Senate panel criticized the Transportation secretary over a flight freeze in November, according to States Newsroom reporter Shauneen Miranda."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror (States Newsroom)",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline and one-line summary only.",
+   "ts": 1796686023,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News · Population",
+   "time": "Dec. 2",
+   "head": "U.S. population could shrink this year for the first time",
+   "body": [
+    "Arizona Mirror reports, in a story by Tim Henderson, that the U.S. population may decline this year for the first time in the nation’s history."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline and one-line summary only.",
+   "ts": 1796685963,
+   "auto": false
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News · History",
+   "time": "Dec. 7",
+   "head": "Remembering Pearl Harbor, 85 years later",
+   "body": [
+    "Today marks 85 years since the Dec. 7, 1941 attack on Pearl Harbor. ABC15 in Phoenix is carrying a look back."
+   ],
+   "chips": [
+    [
+     "out",
+     "ABC15",
+     "https://www.abc15.com/news/local-news/remembering-pearl-harbor-85-years-later"
+    ]
+   ],
+   "note": "Headline only.",
+   "ts": 1796685903,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Chips",
+   "time": "Dec. 4",
+   "head": "Trump visits Arizona chip factory",
+   "body": [
+    "Trump traveled to Arizona on Friday to visit a computer chip factory and highlight Taiwan Semiconductor’s U.S. expansion plans, according to the AP.",
+    "Arizona Mirror reports he credited himself for Arizona’s chip boom. Its headline says the CHIPS Act earned that credit."
+   ],
+   "chips": [
+    [
+     "out",
+     "AP (via MyNorthwest)",
+     "https://mynorthwest.com/?p=4308081"
+    ],
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "I read the Arizona Mirror headline only.",
+   "ts": 1796685843,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Water",
+   "time": "Dec. 7",
+   "head": "Chipmakers use a lot of water; Phoenix-area cities say they can handle it",
+   "body": [
+    "Semiconductor makers such as TSMC and Intel draw heavily on Phoenix and Chandler water. City officials say they have guardrails against overuse, according to KJZZ."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/science/2026-12-07/chipmakers-in-arizona-use-a-lot-of-water-phoenix-area-cities-say-they-can-handle-it"
+    ]
+   ],
+   "note": "One-line summary only.",
+   "ts": 1796685783,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Schools",
+   "time": "Dec. 7",
+   "head": "Watchdog: Arizona school voucher program has less oversight than other states",
+   "body": [
+    "A congressional watchdog review of universal voucher programs found Arizona’s Empowerment Scholarship Accounts have less accountability than programs in other states, according to KJZZ."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/education/2026-12-07/congressional-watchdog-az-school-voucher-program-has-less-oversight-than-other-states"
+    ]
+   ],
+   "note": "One-line summary only.",
+   "ts": 1796685723,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Navajo Nation",
+   "time": "Dec. 5",
+   "head": "Recount widens Crystalyne Curley’s margin in Navajo presidential race",
+   "body": [
+    "A five-day recount ended Friday. It widened the margin of victory for Navajo President-elect Crystalyne Curley and left the outcome unchanged, according to KJZZ."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/indigenous-affairs/2026-12-05/5-day-recount-widens-margin-of-victory-for-navajo-president-elect-crystalyne-curley"
+    ]
+   ],
+   "ts": 1796685663,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Food aid",
+   "time": "Dec. 5",
+   "head": "State projects Arizona can’t avoid federal penalties tied to SNAP changes",
+   "body": [
+    "Arizona’s Department of Economic Security projects the state cannot avoid federal penalties caused by changes to SNAP, according to KJZZ."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/politics/2026-12-05/des-projects-arizona-wont-avoid-federal-penalties-caused-by-snap-changes"
+    ]
+   ],
+   "note": "One-line summary only.",
+   "ts": 1796685603,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Elections",
+   "time": "Dec. 4",
+   "head": "Complaints allege Clean Elections fraud tied to Green candidates’ public funding",
+   "body": [
+    "Arizona Mirror, reporting by Jim Small, says complaints allege fraud connected to public funding for Green Party candidates."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline and one-line summary only. These are allegations.",
+   "ts": 1796685543,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Politics",
+   "time": "Dec. 3",
+   "head": "Lt. Gov.-elect John Giles says he was diagnosed with cancer",
+   "body": [
+    "Arizona Lieutenant Governor-elect John Giles says he was diagnosed with cancer, according to an azfamily headline. Arizona Mirror ran its own report Dec. 3."
+   ],
+   "chips": [
+    [
+     "out",
+     "azfamily",
+     "https://www.azfamily.com/"
+    ],
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/"
+    ]
+   ],
+   "note": "Headline only. I did not read either article.",
+   "ts": 1796685483,
+   "auto": false
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona · Tribal lands",
+   "time": "Dec. 5",
+   "head": "Hopi leaders worry federal permitting overhaul could threaten Chaco Canyon",
+   "body": [
+    "Tribal leaders say the new permitting law would undercut their sovereignty and endanger protected sites such as Chaco Culture National Historical Park, according to KJZZ."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ",
+     "https://www.kjzz.org/indigenous-affairs/2026-12-05/hopi-leaders-worry-federal-permitting-overhaul-could-threaten-chaco-canyon-and-other-ancestral-sites"
+    ]
+   ],
+   "note": "One-line summary only.",
+   "ts": 1796685423,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Southern Baptists",
+   "time": "Dec. 1–3",
+   "head": "Former Southeastern Seminary board chair arrested on child sex charges",
+   "body": [
+    "Carlos Goodrich, 63, chaired the trustees of Southeastern Baptist Theological Seminary from April 2024 to June 2026. He was arrested Dec. 1 in Charlotte, North Carolina, and charged with five counts involving a 14-year-old boy, according to Baptist Press and WBTV.",
+    "The counts are two of statutory sex offense with a child 15 or younger, two of indecent liberties with a child and one of soliciting a child by computer. A judge set bond at $2 million secured, and his next court date is Dec. 17.",
+    "He was also a deacon who handled finances at First Baptist Charlotte, which says it removed him from leadership and volunteer duties. Southeastern says it condemns the alleged actions. These are charges, not convictions."
+   ],
+   "chips": [
+    [
+     "out",
+     "Baptist Press",
+     "https://www.baptistpress.com/resource-library/news/former-southeastern-seminary-board-chair-arrested-for-sex-offenses-with-a-minor/print/"
+    ],
+    [
+     "out",
+     "WBTV",
+     "https://www.wbtv.com/2026/12/02/church-leader-charged-with-child-sex-crimes-after-fbi-investigation-charlotte/"
+    ],
+    [
+     "out",
+     "MinistryWatch",
+     "https://ministrywatch.com/amp/former-southeastern-seminary-board-chair-arrested-for-child-sex-crimes/"
+    ],
+    [
+     "out",
+     "Baptist News Global",
+     "https://baptistnews.com/?p=201851"
+    ]
+   ],
+   "note": "Checked against several outlets. The arrest was in Charlotte, not Wake County as one summary I was given said.",
+   "ts": 1796685363,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Anglican",
+   "time": "Dec. 2",
+   "head": "Anglican archbishop Steve Wood found guilty of violating ordination vows",
+   "body": [
+    "A seven-member Anglican Church in North America court found Archbishop Steve Wood guilty of violating his ordination vows, according to Religion News Service. It split on the verdict. The AP says the court found a pattern of insults and verbal manipulation.",
+    "MinistryWatch reports he was found not guilty of sexual immorality and of abuse of church power. The court also said it did not believe he attempted an unwanted kiss, though it said the woman who brought the charge did so in good faith.",
+    "Wood has 30 days to appeal. If the verdict stands, fellow bishops can reprimand him, keep him suspended or remove him. He has been suspended since late 2025."
+   ],
+   "chips": [
+    [
+     "out",
+     "MinistryWatch (RNS)",
+     "https://ministrywatch.com/amp/acna-archbishop-steve-wood-found-guilty-of-violating-ordination-vows/"
+    ],
+    [
+     "out",
+     "AP (via WSB)",
+     "https://www.wsbtv.com/news/national/church-court-says/LL4CXSL3OM5RBKIJAN7JXQJFAE/"
+    ],
+    [
+     "out",
+     "Christian Century",
+     "https://www.christiancentury.org/node/45851"
+    ]
+   ],
+   "note": "A summary I was given said sentencing is set for January 2027. I did not find that date in these reports.",
+   "ts": 1796685303,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Fraud",
+   "time": "Nov. 19",
+   "head": "Arlington pastor convicted in $6 million investment fraud",
+   "body": [
+    "A federal jury in Fort Worth found Richard Reinaldo Garcia, 53, guilty of one count of conspiracy to commit wire fraud and three counts of wire fraud after a four-day trial, according to Fox 4 and NBC DFW.",
+    "Prosecutors say he used his position as a pastor at Gracia Church to get people to put money into church-property and Christian concert ventures, and that more than 70 victims lost over $6 million. He faces up to 20 years per count and is to be sentenced March 4, 2027."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 4",
+     "https://www.fox4news.com/news/arlington-pastor-convicted-6m-real-estate-investment-fraud-scheme"
+    ],
+    [
+     "out",
+     "NBC DFW",
+     "https://www.nbcdfw.com/news/local/north-texas-pastor-found-guilty-in-real-estate-fraud-case/4109007/"
+    ],
+    [
+     "out",
+     "ChurchLeaders",
+     "https://churchleaders.com/news/2225907-richard-reinaldo-garcia-ponzi.html"
+    ]
+   ],
+   "ts": 1796685243,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Faith Life Church",
+   "time": "Nov. 6",
+   "head": "Son of Ohio megachurch founders convicted on 27 counts",
+   "body": [
+    "A Knox County, Ohio judge found Gary “Tom” Keesee Jr. guilty on all 27 counts after a bench trial, according to MinistryWatch. They are 11 counts of rape, 11 of gross sexual imposition and five of unlawful sexual conduct with a minor. He is free on bond and is due to be sentenced Jan. 8, 2027.",
+    "He is the son of Faith Life Church founders Gary and Drenda Keesee, and a former church media chief and youth leader. None of the offenses happened at the church. His parents face calls to step down, and Drenda Keesee also sits as a county commissioner.",
+    "IBTimes reports the pastors told the congregation God has not told them to resign. It also notes the trial did not establish what either parent knew or when."
+   ],
+   "chips": [
+    [
+     "out",
+     "MinistryWatch",
+     "https://ministrywatch.com/keesee-convicted-on-27-counts/"
+    ],
+    [
+     "out",
+     "IBTimes",
+     "https://www.ibtimes.co.uk/faith-life-church-leaders-stay-after-son-conviction-1831423"
+    ],
+    [
+     "out",
+     "ABC6 Columbus",
+     "https://abc6onyourside.com/news/local/former-faith-life-church-members-call-for-keesees-parents-to-step-down-from-church-gary-tom-27-charges-guilty-sexual-abuse-trial-members-drenda-rape-gross-imposition-unlawful-conduct-with-minor"
+    ]
+   ],
+   "note": "Only the son was charged. His parents and the church were not.",
+   "ts": 1796685183,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Acts 29",
+   "time": "Dec. 1",
+   "head": "Former Acts 29 CEO Steve Timmis and wife appear in court on rape charges",
+   "body": [
+    "Stephen Timmis, 69, and his wife Janet, 61, appeared Dec. 1 at Sheffield Magistrates’ Court in England, where they only confirmed their names, birth dates and address, according to The Star. They were granted bail.",
+    "South Yorkshire Police charged each of them with eight counts of rape against one woman, for alleged offenses between May and September 2008 while he led The Crowded House church. He was CEO of the church-planting network Acts 29 until 2020.",
+    "The charges are allegations, not findings of guilt. A date has been set for their pleas."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Star (Sheffield)",
+     "https://www.thestar.co.uk/news/crime/ex-church-leader-and-wife-granted-bail-after-court-appearance-over-rape-accusations-in-sheffield-9386898"
+    ],
+    [
+     "out",
+     "MinistryWatch",
+     "https://ministrywatch.com/former-acts-29-ceo-and-wife-charged-with-rape-in-the-uk/"
+    ],
+    [
+     "out",
+     "IBTimes",
+     "https://www.ibtimes.co.uk/sheffield-church-couple-rape-charges-police-urge-people-come-forward-1828909"
+    ]
+   ],
+   "note": "Charged in October and in court Dec. 1. I did not see their plea.",
+   "ts": 1796685123,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Southern Baptists",
+   "time": "June 25",
+   "head": "Southern Baptist leaders now downplay the abuse problem, AP reports",
+   "body": [
+    "The Associated Press reports the new Southern Baptist Convention president says the abuse issue was “weaponized” and politicized. Former president Jack Graham denied there was ever a systemic abuse crisis.",
+    "Survivor advocate Christa Brown says the people politicizing it were those in denominational power struggles, not victims. A planned database of accused church workers was scrapped, because leaders said they had no authority to make churches report to a central registry.",
+    "A 2019 Houston Chronicle and San Antonio Express-News report found about 380 Southern Baptist leaders and volunteers faced abuse allegations over two decades, with more than 700 victims."
+   ],
+   "chips": [
+    [
+     "out",
+     "AP (via ABC News)",
+     "https://abcnews.com/US/wireStory/roiled-sexual-abuse-issue-southern-baptist-leadership-now-134198427"
+    ],
+    [
+     "out",
+     "AP (via AJC)",
+     "https://www.ajc.com/news/2026/06/once-roiled-by-sexual-abuse-issue-southern-baptist-leadership-now-downplays-its-extent/"
+    ]
+   ],
+   "note": "This is June, not this week. The Sept. 30 update in the Sills lawsuit against the SBC is not covered here.",
+   "ts": 1796685063,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Fraud",
+   "time": "Oct. 13",
+   "head": "Washington pastor indicted in alleged $13 million fraud against church members",
+   "body": [
+    "Cristian Popescu, pastor of Passion for Christ church in Kirkland, was arraigned on an indictment for wire fraud and money laundering, according to a Seattle-area report. Prosecutors say he told members God had chosen them to invest in a company.",
+    "He is charged with 10 counts of wire fraud and five counts of money laundering. This is an allegation, not a conviction."
+   ],
+   "chips": [
+    [
+     "out",
+     "MyNorthwest",
+     "https://mynorthwest.com/crime-blotter/pastor-kirkland-indicted/4286112"
+    ],
+    [
+     "out",
+     "IBTimes",
+     "https://www.ibtimes.co.uk/seattle-pastor-cristian-popescu-alleged-13-million-fraud-1825838"
+    ]
+   ],
+   "note": "None of what I read names his denomination. Check before treating this as Protestant.",
+   "ts": 1796685003,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Baptist",
+   "time": "Oct. 1",
+   "head": "South Carolina Baptist pastor and wife arrested over alleged misuse of church funds",
+   "body": [
+    "The Richland County sheriff announced that Pastor Barry Spears was charged with first-degree Computer Crime Act violations, forgery involving $10,000 or more, and breach of trust with fraudulent intent. His wife, Jeri Spears, is charged with obtaining goods under pretenses involving $10,000 or more.",
+    "Both were released on personal recognizance bonds. ChurchLeaders’ headline puts the alleged theft at $200,000. The charges are allegations."
+   ],
+   "chips": [
+    [
+     "out",
+     "ABC News 4",
+     "https://abcnews4.com/news/state/2026-10-01-pastor-and-wife-charged-with-misuse-of-church-funds-barry-spears-jeri-spears-crime-investigation-fraud-forgery"
+    ],
+    [
+     "out",
+     "ChurchLeaders",
+     "https://churchleaders.com/news/2223478-barry-spears-200k-theft-from-church.html"
+    ]
+   ],
+   "note": "I saw no plea or court date.",
+   "ts": 1796684943,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Church of Christ",
+   "time": "Date not shown",
+   "head": "Former Chicago Church of Christ pastor charged over alleged $2 million investment scheme",
+   "body": [
+    "Federal prosecutors say Winston Batino persuaded about 40 church members to invest roughly $2 million in a rehabilitation facility that never existed, according to Fox 32 Chicago.",
+    "He is charged with wire fraud and filing false tax statements and pleaded not guilty. The church says it fired him as soon as it learned of the alleged scheme."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox 32 Chicago",
+     "https://fox32chicago.com/news/buffalo-grove-pastor-accused-2m-fraud-scheme-involving-church-investors"
+    ],
+    [
+     "out",
+     "Christian Post",
+     "https://www.christianpost.com/news/former-chicago-church-of-christ-pastor-accused-of-2m-fraud.html"
+    ]
+   ],
+   "note": "The articles I read did not show a date. Allegations only.",
+   "ts": 1796684883,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Gateway Church",
+   "time": "Updated Oct.",
+   "head": "Gateway Church fallout continues two years after founder Robert Morris resigned",
+   "body": [
+    "Morris resigned as the Texas megachurch’s founding pastor after a woman said he sexually abused her in the 1980s, beginning when she was 12, according to the AP. ChurchLeaders’ October 2026 update says his retirement payout dispute moved to arbitration in May.",
+    "It also says the accuser’s defamation suit against the church and elders was dismissed on religious-liberty grounds, and that she asked the Texas Supreme Court to review it as of September."
+   ],
+   "chips": [
+    [
+     "out",
+     "ChurchLeaders",
+     "https://churchleaders.com/pastors/2223521-megachurches-after-pastor-fell.html"
+    ],
+    [
+     "out",
+     "AP (via News3LV)",
+     "https://news3lv.com/news/nation-world/texas-megachurch-pastor-resigns-after-woman-says-he-sexually-abused-her-in-the-1980s"
+    ]
+   ],
+   "note": "I did not check what has happened to Morris legally since his resignation.",
+   "ts": 1796684823,
+   "auto": false
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant · Hope Fellowship",
+   "time": "Earlier in 2026",
+   "head": "Texas megachurch lead pastor resigns after confessing “sexual sin and moral failure”",
+   "body": [
+    "Hope Fellowship in Frisco, Texas, said its co-founder and lead pastor John McKinzie confessed to leaders and resigned the next day, and the board accepted it, according to CBS News Texas.",
+    "CBS also notes it was the second case that year of a Hope Fellowship pastor dismissed over sexual behavior. In January the church fired a student pastor who admitted inappropriate contact with a minor a decade earlier."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News Texas",
+     "https://www.cbsnews.com/texas/news/hope-fellowship-church-founder-and-pastor-john-mckinzie-resigns"
+    ],
+    [
+     "out",
+     "FOX 4",
+     "https://www.fox4news.com/news/hope-fellowship-john-mckinzie-resigns-frisco-mckinney-prosper"
+    ]
+   ],
+   "note": "The articles I read did not show an exact date.",
+   "ts": 1796684763,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 6",
+   "head": "Pope on Ukraine: no reason justifies violence against civilians",
+   "body": [
+    "Pope Leo XIV renewed his appeal for an end to the war in Ukraine after recent attacks killed civilians, and urged respect for international humanitarian law.",
+    "He also expressed closeness to people displaced by flooding in Gaza and called for an urgent humanitarian response."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+    ]
+   ],
+   "ts": 1796684703,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 7",
+   "head": "Pope to visit Croatia and Slovenia in May 2027",
+   "body": [
+    "Vatican News reports the Pope will travel to Croatia and Slovenia in May 2027."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+    ]
+   ],
+   "note": "Headline only. I have not read the full article.",
+   "ts": 1796684643,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 8",
+   "head": "Pope to lay a wreath at the Spanish Steps for the Immaculate Conception",
+   "body": [
+    "On Tuesday, the Solemnity of the Immaculate Conception, Pope Leo XIV will join Rome’s annual floral tribute to the Virgin Mary and lay a wreath on the statue of Mary by the Spanish Steps."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News newsletter",
+     "https://www.vaticannews.va/en/newsletter/2026/12/vatican-brief-3-december-2026.html"
+    ]
+   ],
+   "ts": 1796684583,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 7",
+   "head": "Pope to seminarians: make time for Christ in prayer",
+   "body": [
+    "Vatican News reports the Pope’s message to students and seminarians on making time for prayer."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html"
+    ]
+   ],
+   "note": "Headline only. I have not read the full article.",
+   "ts": 1796684523,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 6",
+   "head": "Pope at a Rome parish: all of us must learn to work for peace",
+   "body": [
+    "During an Advent visit to a Rome parish, the Pope spoke with children about peace, according to Vatican News. A second report covers his remarks on walking together to make the city’s “deserts” bloom."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News · children",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html"
+    ],
+    [
+     "off",
+     "Vatican News · parish",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html"
+    ]
+   ],
+   "note": "Headlines only. I have not read the full articles.",
+   "ts": 1796684463,
+   "auto": false
+  },
+  {
+   "sec": "vat",
+   "tag": "Holy Land",
+   "time": "Dec. 1",
+   "head": "West Bank: “We refuse to be enemies” at the Tent of Nations",
+   "body": [
+    "Vatican News carries an interview from the Tent of Nations in the West Bank on non-violence and peace."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/world/news/2026-12/west-bank-tent-of-nations-interview-nassar-non-violence-peace.html"
+    ]
+   ],
+   "note": "Headline only. I have not read the full interview.",
+   "ts": 1796684403,
+   "auto": false
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel · Politics",
+   "time": "Dec. 6–7",
+   "head": "Eisenkot says he has formed a government to replace Netanyahu",
+   "body": [
+    "Opposition leader Gadi Eisenkot says he has formed a government, but it still needs Knesset support, according to Al Jazeera. He invited Netanyahu’s Likud to join before a confidence vote.",
+    "Al-Monitor reported Dec. 3 that Eisenkot has deals with allied parties for a minority coalition and wants a confidence vote within days."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/middle-east/"
+    ],
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
+    ]
+   ],
+   "note": "I did not confirm the date of the vote.",
+   "ts": 1796684343,
+   "auto": false
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel · Politics",
+   "time": "Dec. 1–3",
+   "head": "How the confidence vote works, and what happens if it fails",
+   "body": [
+    "Israeli law does not require 61 votes in favor. What matters is winning more votes for than against, according to Ynet.",
+    "If more lawmakers vote against, Eisenkot’s mandate ends on the spot. Il Foglio reports his bloc has 48 seats and is counting on abstentions. Al-Monitor says he may need the Joint List, a bloc of three parties representing Israel’s Arab minority."
+   ],
+   "chips": [
+    [
+     "out",
+     "Ynet",
+     "https://www.ynetnews.com/article/rkok8lxkxl"
+    ],
+    [
+     "out",
+     "Il Foglio",
+     "https://www.ilfoglio.it/en/world/2026/12/01/news/eisenkot-presenta-una-non-maggioranza-dopo-la-chiamata-di-intese-con-trump--415394"
+    ],
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag"
+    ]
+   ],
+   "ts": 1796684283,
+   "auto": false
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel · Politics",
+   "time": "Background",
+   "head": "How October’s inconclusive election came out",
+   "body": [
+    "Netanyahu’s right-wing bloc won 53 seats, Eisenkot’s opposition bloc 48, and Arab parties 19, out of 120.",
+    "President Isaac Herzog asked Eisenkot to form a government after he got 67 recommendations from lawmakers to Netanyahu’s 46."
+   ],
+   "chips": [
+    [
+     "out",
+     "KUTV (AP photo caption)",
+     "https://kutv.com/news/nation-world/gallery/deadline-looms-for-eisenkot-navigating-israels-fractured-politics-in-prime-minister-bid?photo=1"
+    ]
+   ],
+   "ts": 1796684223,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Iran war",
+   "time": "Dec. 4–7",
+   "head": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+   "body": [
+    "A US Air Force F-16 went down near the Strait of Hormuz on Dec. 4, and a drone boat rescued the pilot, according to reports that trace back to the Wall Street Journal.",
+    "Al Jazeera’s headlines say the US military now states the jet was hit by another US aircraft, after an earlier preliminary US explanation of “incorrect targeting.”"
+   ],
+   "chips": [
+    [
+     "out",
+     "Air & Space Forces",
+     "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+    ],
+    [
+     "out",
+     "i24NEWS",
+     "https://www.i24news.tv/en/news/middle-east/artc-report-us-f-16-crashes-near-hormuz-pilot-rescued-by-drone-boat"
+    ],
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/middle-east/"
+    ]
+   ],
+   "note": "For Al Jazeera I read headlines and one-line summaries only.",
+   "ts": 1796684163,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Iran war",
+   "time": "Dec. 4",
+   "head": "Why attacks are intensifying in the Strait of Hormuz",
+   "body": [
+    "Al Jazeera quotes Hamidreza Azizi, an Iran analyst at the International Crisis Group, saying the escalation reflects Iran’s efforts to break the US blockade without triggering a full-scale war.",
+    "Background: the war began with US and Israeli strikes on Feb. 28, and the US enforces a naval blockade of Iranian ports."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera analysis",
+     "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+    ],
+    [
+     "out",
+     "The Defense Post",
+     "https://thedefensepost.com/2026/11/28/irgc-us-f16-hormuz/amp/"
+    ]
+   ],
+   "ts": 1796684103,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Saudi Arabia · Yemen",
+   "time": "Dec. 3–6",
+   "head": "Houthi drone hits a landmark tower in Riyadh",
+   "body": [
+    "A Houthi drone attack hit a landmark tower in the Saudi capital after a coalition strike on Sanaa, according to Al Jazeera.",
+    "On Dec. 3 a Saudi-led coalition said it intercepted a Houthi cruise missile heading toward Riyadh."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/middle-east/"
+    ],
+    [
+     "out",
+     "Nation Thailand",
+     "https://www.nationthailand.com/news/world/40074244"
+    ]
+   ],
+   "ts": 1796684043,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Iran",
+   "time": "Dec. 6",
+   "head": "Iran’s foreign minister: blockade and sanctions are the cost of sovereignty",
+   "body": [
+    "Iran’s foreign minister told Al Jazeera the region cannot stay in a state of neither war nor peace, according to Al Jazeera’s summary."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/middle-east/"
+    ]
+   ],
+   "note": "Summary line only. I have not read the full interview.",
+   "ts": 1796683983,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Qatar",
+   "time": "Dec. 6",
+   "head": "Qatar’s prime minister: Middle East security must come from within the region",
+   "body": [
+    "Qatar’s prime minister spoke on regional security at the Doha Forum, according to Al Jazeera."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/middle-east/"
+    ]
+   ],
+   "note": "Summary line only.",
+   "ts": 1796683923,
+   "auto": false
+  },
+  {
+   "sec": "mid",
+   "tag": "Gaza",
+   "time": "Dec. 6",
+   "head": "Heavy rains cause flooding in the Gaza Strip",
+   "body": [
+    "Vatican News reports heavy rains have led to flooding in Gaza. The Pope expressed closeness to displaced people there and called for an urgent humanitarian response."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/world/news/2026-12/heavy-rains-lead-to-flooding-in-gaza-strip.html"
+    ]
+   ],
+   "note": "Headline only. I did not find a current UN or aid-agency count.",
+   "ts": 1796683863,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil",
+   "time": "Dec. 3–4",
+   "head": "Brent slides to about $90–92 as US output hits a record",
+   "body": [
+    "Brent crude settled at $92.94 a barrel on Dec. 3, down 2.5%, as record US production and rising stocks outweighed worries about attacks on Gulf shipping.",
+    "On Dec. 4 Brent futures were around $92.15 and WTI near $83.72. Oilprice.com said prices were set for a $5-a-barrel weekly loss, with Brent near $90, on rising US inventories and weaker Chinese demand."
+   ],
+   "chips": [
+    [
+     "out",
+     "Nation Thailand",
+     "https://www.nationthailand.com/news/world/40074244"
+    ],
+    [
+     "out",
+     "Energy Report (AlphaMaven)",
+     "https://alpha-maven.com/news/managed-futures/fizzle-sticks-the-energy-report-12042026"
+    ],
+    [
+     "out",
+     "Oilprice.com",
+     "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html"
+    ]
+   ],
+   "note": "Newest prices I found are from Dec. 4. The EIA page returned an old copy.",
+   "ts": 1796683803,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil",
+   "time": "Dec. 4",
+   "head": "Forecasts: possible 2027 surplus, OPEC+ adds supply",
+   "body": [
+    "OPEC+ approved an output-target increase of 188,000 barrels a day. Rystad Energy projects a possible surplus of 3.8 million barrels a day in the first quarter of 2027, and Goldman Sachs forecasts Brent at $78 by December 2027.",
+    "Brent open interest fell to its lowest since September 2024, a sign speculators are leaving the market, per the Energy Report."
+   ],
+   "chips": [
+    [
+     "out",
+     "Energy Report (AlphaMaven)",
+     "https://alpha-maven.com/news/managed-futures/fizzle-sticks-the-energy-report-12042026"
+    ]
+   ],
+   "ts": 1796683743,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil · US reserve",
+   "time": "Dec. 4",
+   "head": "US strategic reserve down to 270 million barrels",
+   "body": [
+    "The Strategic Petroleum Reserve has fallen to 270.458 million barrels. Bank of America sees government refilling adding $10 to $20 a barrel next year, according to the Energy Report."
+   ],
+   "chips": [
+    [
+     "out",
+     "Energy Report (AlphaMaven)",
+     "https://alpha-maven.com/news/managed-futures/fizzle-sticks-the-energy-report-12042026"
+    ]
+   ],
+   "ts": 1796683683,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil · OPEC+",
+   "time": "Nov. 30",
+   "head": "OPEC+ pushes 2027 quota talks to June",
+   "body": [
+    "Fuel analyst Patrick De Haan reported that on Nov. 30 January WTI settled at $82.40, and OPEC+ pushed talks on 2027 quotas to June."
+   ],
+   "chips": [
+    [
+     "out",
+     "Trucking news (TTNews)",
+     "https://www.ttnews.com/articles/oil-prices-surplus-warnings"
+    ]
+   ],
+   "note": "Based on a posted market summary by one analyst.",
+   "ts": 1796683623,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil · Hormuz",
+   "time": "Nov. 21",
+   "head": "Why Hormuz moves the oil price",
+   "body": [
+    "Iran has restricted shipping through the Strait of Hormuz since the war began. The strait normally carried about a fifth of the world’s oil, according to Al Jazeera.",
+    "The US has imposed a naval blockade on Iranian ports in response."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://aljazeera.com/news/2026/11/21/iran-says-held-talks-with-qatari-mediators-urges-us-to-accept-conditions"
+    ]
+   ],
+   "ts": 1796683563,
+   "auto": false
+  },
+  {
+   "sec": "oil",
+   "tag": "Business · Pakistan",
+   "time": "Early Dec.",
+   "head": "Pakistan inflation hits 9.7% in November; prime minister blames the Gulf war",
+   "body": [
+    "Business Recorder headlines report Pakistan’s inflation at 9.7% in November 2026 and its trade deficit up 45% from a year earlier to $4.2 billion.",
+    "Prime Minister Shehbaz Sharif says inflation would have been 3% without the Gulf war."
+   ],
+   "chips": [
+    [
+     "out",
+     "Business Recorder",
+     "https://www.brecorder.com/news/40313682"
+    ]
+   ],
+   "note": "Headlines only. I have not read the articles.",
+   "ts": 1796683503,
+   "auto": false
+  }
+ ]
+}
