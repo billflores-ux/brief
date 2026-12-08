@@ -25,6 +25,8 @@ STORIES = "docs/stories.json"
 API_KEY = os.environ.get("LLM_API_KEY", "")
 API_URL = os.environ.get("LLM_API_URL") or "https://api.deepinfra.com/v1/openai/chat/completions"
 MODEL = os.environ.get("LLM_MODEL") or "meta-llama/Meta-Llama-3.1-70B-Instruct"
+STATUS = []
+UA = "Mozilla/5.0 (compatible; TheBriefBot/1.0; personal news reader)"
 MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 
 
@@ -69,17 +71,34 @@ def collect(topic, seen, cutoff_ts, limit):
     """Return new items for one topic, with duplicate coverage merged."""
     items = []
     for feed in topic["feeds"]:
+        stat = {"topic": topic["name"], "feed": feed["name"], "url": feed["url"], "entries": 0, "kept": 0, "error": ""}
+        STATUS.append(stat)
         try:
-            parsed = feedparser.parse(feed["url"], agent="TheBriefBot/1.0")
+            if feed["url"].startswith("http"):
+                r = requests.get(feed["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"}, timeout=25)
+                stat["http"] = r.status_code
+                r.raise_for_status()
+                parsed = feedparser.parse(r.content)
+            else:
+                parsed = feedparser.parse(feed["url"])
         except Exception as e:  # a broken feed must never stop the run
+            stat["error"] = str(e)[:120]
             print(f"  skip {feed['name']}: {e}")
             continue
+        stat["entries"] = len(parsed.entries)
         if not parsed.entries:
-            print(f"  empty or unreachable: {feed['name']}")
+            print(f"  empty: {feed['name']}")
             continue
         for e in parsed.entries[:25]:
             link = (e.get("link") or "").strip()
             title = clean(e.get("title"))
+            src_name = feed["name"]
+            if "news.google.com" in feed["url"]:
+                gs = clean((e.get("source") or {}).get("title", ""))
+                if gs:
+                    src_name = gs + " (via Google News)"
+                    if title.endswith(" - " + gs):
+                        title = title[: -len(" - " + gs)]
             if not link or not title or link in seen:
                 continue
             pub = e.get("published_parsed") or e.get("updated_parsed")
@@ -90,8 +109,9 @@ def collect(topic, seen, cutoff_ts, limit):
             if not pass_gate(topic, feed, f"{title} {text}"):
                 continue
             seen.add(link)
+            stat["kept"] += 1
             item = {"title": title, "text": text, "ts": ts,
-                    "chips": [["off" if feed.get("official") else "out", feed["name"], link]]}
+                    "chips": [["off" if feed.get("official") else "out", src_name, link]]}
             for old in items:
                 if same_story(old["title"], title):
                     old["chips"] += item["chips"]
@@ -166,6 +186,8 @@ def main(force=False):
         changed = True
         print(f"  added {len(items)}")
 
+    if STATUS:
+        save_json("docs/status.json", {"checked": datetime.now(timezone.utc).isoformat(timespec="minutes"), "feeds": STATUS})
     if changed:
         store["stories"] = [s for s in store["stories"] if s.get("ts", now) >= keep_cut or not s.get("auto")]
         # curated (hand-written) stories also expire after keep_days of being seeded
