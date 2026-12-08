@@ -1,0 +1,203 @@
+{
+ "checked": "2026-12-08T10:50+00:00",
+ "feeds": [
+  {
+   "topic": "U.S. News",
+   "feed": "NPR",
+   "url": "https://feeds.npr.org/1003/rss.xml",
+   "entries": 10,
+   "kept": 6,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/us",
+   "entries": 30,
+   "kept": 13,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "Fox News",
+   "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+   "entries": 25,
+   "kept": 5,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "The Hill",
+   "url": "https://thehill.com/homenews/feed/",
+   "entries": 15,
+   "kept": 10,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "NPR Politics",
+   "url": "https://feeds.npr.org/1014/rss.xml",
+   "entries": 10,
+   "kept": 4,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/politics",
+   "entries": 30,
+   "kept": 2,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "Fox News",
+   "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
+   "entries": 25,
+   "kept": 5,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "The Hill",
+   "url": "https://thehill.com/policy/feed/",
+   "entries": 15,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "White House",
+   "url": "https://www.whitehouse.gov/news/feed/",
+   "entries": 30,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Arizona",
+   "feed": "Arizona Mirror",
+   "url": "https://azmirror.com/feed/",
+   "entries": 100,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Arizona",
+   "feed": "KJZZ",
+   "url": "https://kjzz.org/rss.xml",
+   "entries": 0,
+   "kept": 0,
+   "error": "404 Client Error: Not Found for url: https://www.kjzz.org/rss.xml",
+   "http": 404
+  },
+  {
+   "topic": "Arizona",
+   "feed": "Google News: Arizona",
+   "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 100,
+   "kept": 14,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Vatican News",
+   "url": "https://www.vaticannews.va/en.rss.xml",
+   "entries": 50,
+   "kept": 1,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Catholic News Agency",
+   "url": "https://www.catholicnewsagency.com/rss/news.xml",
+   "entries": 50,
+   "kept": 2,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Israel",
+   "feed": "Times of Israel",
+   "url": "https://www.timesofisrael.com/feed/",
+   "entries": 0,
+   "kept": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.timesofisrael.com/feed/",
+   "http": 403
+  },
+  {
+   "topic": "Israel",
+   "feed": "Jerusalem Post",
+   "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx",
+   "entries": 30,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Israel",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "entries": 25,
+   "kept": 3,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Middle East",
+   "feed": "BBC Middle East",
+   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+   "entries": 31,
+   "kept": 2,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Middle East",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "entries": 25,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Middle East",
+   "feed": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "entries": 20,
+   "kept": 6,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Oil & Business",
+   "feed": "OilPrice.com",
+   "url": "https://oilprice.com/rss/main",
+   "entries": 15,
+   "kept": 6,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Oil & Business",
+   "feed": "Google News: oil",
+   "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 25,
+   "kept": 12,
+   "error": "",
+   "http": 200
+  }
+ ]
+}
