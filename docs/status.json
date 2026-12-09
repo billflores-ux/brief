@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-08T22:20+00:00",
+ "checked": "2026-12-09T07:38+00:00",
  "feeds": [
   {
    "topic": "U.S. News",
    "feed": "NPR",
    "url": "https://feeds.npr.org/1003/rss.xml",
    "entries": 10,
-   "kept": 4,
+   "kept": 0,
    "error": "",
    "http": 200
   },
@@ -15,7 +15,7 @@
    "feed": "CBS News",
    "url": "https://www.cbsnews.com/latest/rss/us",
    "entries": 30,
-   "kept": 22,
+   "kept": 11,
    "error": "",
    "http": 200
   },
@@ -24,7 +24,7 @@
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/us.xml",
    "entries": 25,
-   "kept": 10,
+   "kept": 5,
    "error": "",
    "http": 200
   },
@@ -42,7 +42,7 @@
    "feed": "NPR Politics",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "entries": 10,
-   "kept": 6,
+   "kept": 3,
    "error": "",
    "http": 200
   },
@@ -51,7 +51,7 @@
    "feed": "CBS News",
    "url": "https://www.cbsnews.com/latest/rss/politics",
    "entries": 30,
-   "kept": 5,
+   "kept": 0,
    "error": "",
    "http": 200
   },
@@ -60,7 +60,7 @@
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
    "entries": 25,
-   "kept": 25,
+   "kept": 5,
    "error": "",
    "http": 200
   },
@@ -69,7 +69,7 @@
    "feed": "The Hill",
    "url": "https://thehill.com/policy/feed/",
    "entries": 15,
-   "kept": 6,
+   "kept": 1,
    "error": "",
    "http": 200
   },
@@ -78,7 +78,7 @@
    "feed": "White House",
    "url": "https://www.whitehouse.gov/news/feed/",
    "entries": 30,
-   "kept": 3,
+   "kept": 1,
    "error": "",
    "http": 200
   },
@@ -87,7 +87,7 @@
    "feed": "Arizona Mirror",
    "url": "https://azmirror.com/feed/",
    "entries": 100,
-   "kept": 4,
+   "kept": 1,
    "error": "",
    "http": 200
   },
@@ -105,7 +105,7 @@
    "feed": "Google News: Arizona",
    "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
    "entries": 100,
-   "kept": 24,
+   "kept": 12,
    "error": "",
    "http": 200
   },
@@ -114,7 +114,7 @@
    "feed": "Vatican News",
    "url": "https://www.vaticannews.va/en.rss.xml",
    "entries": 50,
-   "kept": 5,
+   "kept": 0,
    "error": "",
    "http": 200
   },
@@ -123,7 +123,7 @@
    "feed": "Catholic News Agency",
    "url": "https://www.catholicnewsagency.com/rss/news.xml",
    "entries": 50,
-   "kept": 10,
+   "kept": 1,
    "error": "",
    "http": 200
   },
@@ -150,7 +150,7 @@
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 1,
+   "kept": 0,
    "error": "",
    "http": 200
   },
@@ -168,7 +168,7 @@
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 4,
+   "kept": 8,
    "error": "",
    "http": 200
   },
@@ -177,7 +177,7 @@
    "feed": "Al-Monitor",
    "url": "https://www.al-monitor.com/rss",
    "entries": 20,
-   "kept": 11,
+   "kept": 9,
    "error": "",
    "http": 200
   },
@@ -186,7 +186,7 @@
    "feed": "OilPrice.com",
    "url": "https://oilprice.com/rss/main",
    "entries": 15,
-   "kept": 15,
+   "kept": 6,
    "error": "",
    "http": 200
   },
@@ -194,10 +194,64 @@
    "topic": "Oil & Business",
    "feed": "Google News: oil",
    "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 26,
-   "kept": 14,
+   "entries": 23,
+   "kept": 10,
    "error": "",
    "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Religion News Service",
+   "url": "https://religionnews.com/feed/",
+   "entries": 10,
+   "kept": 2,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "MinistryWatch",
+   "url": "https://ministrywatch.com/feed/",
+   "entries": 10,
+   "kept": 2,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Baptist News Global",
+   "url": "https://baptistnews.com/feed/",
+   "entries": 12,
+   "kept": 1,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Baptist Press",
+   "url": "https://www.baptistpress.com/feed/",
+   "entries": 0,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Google News: church cases",
+   "url": "https://news.google.com/rss/search?q=(pastor+OR+megachurch+OR+%22church+leader%22)+(indicted+OR+arrested+OR+charged+OR+convicted)+when:7d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 61,
+   "kept": 0,
+   "error": "",
+   "http": 200
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Justice Department",
+   "url": "https://www.justice.gov/feeds/opa/justice-news.xml",
+   "entries": 0,
+   "kept": 0,
+   "error": "404 Client Error: Not Found for url: https://www.justice.gov/feeds/opa/justice-news.xml",
+   "http": 404
   }
  ]
 }
