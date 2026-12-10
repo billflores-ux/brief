@@ -4,75 +4,214 @@
   "max_new_per_run": 12,
   "topics": {
     "usn": {
-      "name": "U.S. News", "refresh_hours": 2,
+      "name": "U.S. News",
+      "refresh_hours": 2,
       "feeds": [
-        {"name": "NPR", "url": "https://feeds.npr.org/1003/rss.xml"},
-        {"name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/us"},
-        {"name": "Fox News", "url": "https://moxie.foxnews.com/google-publisher/us.xml"},
-        {"name": "The Hill", "url": "https://thehill.com/homenews/feed/"}
+        {
+          "name": "NPR",
+          "url": "https://feeds.npr.org/1003/rss.xml"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/latest/rss/us"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://moxie.foxnews.com/google-publisher/us.xml"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/feed/"
+        }
       ]
     },
     "pol": {
-      "name": "U.S. Politics", "refresh_hours": 2,
+      "name": "U.S. Politics",
+      "refresh_hours": 2,
       "feeds": [
-        {"name": "NPR Politics", "url": "https://feeds.npr.org/1014/rss.xml"},
-        {"name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/politics"},
-        {"name": "Fox News", "url": "https://moxie.foxnews.com/google-publisher/politics.xml"},
-        {"name": "The Hill", "url": "https://thehill.com/policy/feed/"},
-        {"name": "White House", "url": "https://www.whitehouse.gov/news/feed/", "official": true}
+        {
+          "name": "NPR Politics",
+          "url": "https://feeds.npr.org/1014/rss.xml"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/latest/rss/politics"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://moxie.foxnews.com/google-publisher/politics.xml"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/feed/"
+        },
+        {
+          "name": "White House",
+          "url": "https://www.whitehouse.gov/news/feed/",
+          "official": true
+        }
       ]
     },
     "az": {
-      "name": "Arizona", "refresh_hours": 3,
+      "name": "Arizona",
+      "refresh_hours": 3,
       "feeds": [
-        {"name": "Arizona Mirror", "url": "https://azmirror.com/feed/"},
-        {"name": "KJZZ", "url": "https://kjzz.org/rss.xml"},
-        {"name": "Google News: Arizona", "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en"}
+        {
+          "name": "Arizona Mirror",
+          "url": "https://azmirror.com/feed/"
+        },
+        {
+          "name": "Google News: KJZZ",
+          "url": "https://news.google.com/rss/search?q=site:kjzz.org+when:2d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Google News: Arizona",
+          "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en"
+        }
       ]
     },
     "vat": {
-      "name": "Vatican", "refresh_hours": 6,
+      "name": "Vatican",
+      "refresh_hours": 6,
       "feeds": [
-        {"name": "Vatican News", "url": "https://www.vaticannews.va/en.rss.xml", "official": true},
-        {"name": "Catholic News Agency", "url": "https://www.catholicnewsagency.com/rss/news.xml"}
+        {
+          "name": "Vatican News",
+          "url": "https://www.vaticannews.va/en.rss.xml",
+          "official": true
+        },
+        {
+          "name": "Catholic News Agency",
+          "url": "https://www.catholicnewsagency.com/rss/news.xml"
+        }
       ]
     },
     "isr": {
-      "name": "Israel", "refresh_hours": 3,
+      "name": "Israel",
+      "refresh_hours": 3,
       "feeds": [
-        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/feed/"},
-        {"name": "Jerusalem Post", "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx"},
-        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "keywords": ["israel", "netanyahu", "knesset", "eisenkot", "gaza"]}
+        {
+          "name": "Google News: Times of Israel",
+          "url": "https://news.google.com/rss/search?q=site:timesofisrael.com+when:2d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "keywords": [
+            "israel",
+            "netanyahu",
+            "knesset",
+            "eisenkot",
+            "gaza"
+          ]
+        }
       ]
     },
     "mid": {
-      "name": "Middle East", "refresh_hours": 3,
+      "name": "Middle East",
+      "refresh_hours": 3,
       "feeds": [
-        {"name": "BBC Middle East", "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"},
-        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "keywords": ["iran", "hormuz", "saudi", "yemen", "houthi", "qatar", "gulf", "iraq", "syria", "lebanon"]},
-        {"name": "Al-Monitor", "url": "https://www.al-monitor.com/rss"}
+        {
+          "name": "BBC Middle East",
+          "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "keywords": [
+            "iran",
+            "hormuz",
+            "saudi",
+            "yemen",
+            "houthi",
+            "qatar",
+            "gulf",
+            "iraq",
+            "syria",
+            "lebanon"
+          ]
+        },
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/rss"
+        }
       ]
     },
     "oil": {
-      "name": "Oil & Business", "refresh_hours": 3,
+      "name": "Oil & Business",
+      "refresh_hours": 3,
       "feeds": [
-        {"name": "OilPrice.com", "url": "https://oilprice.com/rss/main"},
-        {"name": "Google News: oil", "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en"}
+        {
+          "name": "OilPrice.com",
+          "url": "https://oilprice.com/rss/main"
+        },
+        {
+          "name": "Google News: oil",
+          "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en"
+        }
       ]
     },
     "prot": {
-      "name": "Protestant", "refresh_hours": 24,
+      "name": "Protestant",
+      "refresh_hours": 24,
       "all_of": [
-        ["pastor", "church", "ministry", "seminary", "megachurch", "evangelical", "baptist", "anglican", "bishop", "denomination"],
-        ["charged", "arrested", "indicted", "convicted", "sentenced", "guilty", "abuse", "fraud", "embezzl", "resign", "misconduct", "lawsuit", "allegation"]
+        [
+          "pastor",
+          "church",
+          "ministry",
+          "seminary",
+          "megachurch",
+          "evangelical",
+          "baptist",
+          "anglican",
+          "bishop",
+          "denomination"
+        ],
+        [
+          "charged",
+          "arrested",
+          "indicted",
+          "convicted",
+          "sentenced",
+          "guilty",
+          "abuse",
+          "fraud",
+          "embezzl",
+          "resign",
+          "misconduct",
+          "lawsuit",
+          "allegation"
+        ]
       ],
       "feeds": [
-        {"name": "Religion News Service", "url": "https://religionnews.com/feed/"},
-        {"name": "MinistryWatch", "url": "https://ministrywatch.com/feed/"},
-        {"name": "Baptist News Global", "url": "https://baptistnews.com/feed/"},
-        {"name": "Baptist Press", "url": "https://www.baptistpress.com/feed/"},
-        {"name": "Google News: church cases", "url": "https://news.google.com/rss/search?q=(pastor+OR+megachurch+OR+%22church+leader%22)+(indicted+OR+arrested+OR+charged+OR+convicted)+when:7d&hl=en-US&gl=US&ceid=US:en"},
-        {"name": "Justice Department", "url": "https://www.justice.gov/feeds/opa/justice-news.xml", "official": true}
+        {
+          "name": "Religion News Service",
+          "url": "https://religionnews.com/feed/"
+        },
+        {
+          "name": "MinistryWatch",
+          "url": "https://ministrywatch.com/feed/"
+        },
+        {
+          "name": "Baptist News Global",
+          "url": "https://baptistnews.com/feed/"
+        },
+        {
+          "name": "Baptist Press",
+          "url": "https://www.baptistpress.com/feed/"
+        },
+        {
+          "name": "Google News: church cases",
+          "url": "https://news.google.com/rss/search?q=(pastor+OR+megachurch+OR+%22church+leader%22)+(indicted+OR+arrested+OR+charged+OR+convicted)+when:7d&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Justice Department",
+          "url": "https://www.justice.gov/feeds/opa/justice-news.xml",
+          "official": true
+        }
       ]
     }
   }

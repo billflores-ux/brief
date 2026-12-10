@@ -187,7 +187,14 @@ def main(force=False):
         print(f"  added {len(items)}")
 
     if STATUS:
-        save_json("docs/status.json", {"checked": datetime.now(timezone.utc).isoformat(timespec="minutes"), "feeds": STATUS})
+        nowiso = datetime.now(timezone.utc).isoformat(timespec="minutes")
+        prev = load_json("docs/status.json", {}).get("feeds", [])
+        names = {(t["topic"], t["feed"]) for t in STATUS}
+        live = {(t["name"], f["name"]) for t in cfg["topics"].values() for f in t["feeds"]}
+        for t in STATUS:
+            t["checked"] = nowiso
+        keep = [t for t in prev if (t["topic"], t["feed"]) not in names and (t["topic"], t["feed"]) in live]
+        save_json("docs/status.json", {"checked": nowiso, "feeds": keep + STATUS})
     if changed:
         store["stories"] = [s for s in store["stories"] if s.get("ts", now) >= keep_cut or not s.get("auto")]
         # curated (hand-written) stories also expire after keep_days of being seeded
