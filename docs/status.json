@@ -1,32 +1,35 @@
 {
- "checked": "2026-12-09T23:23+00:00",
+ "checked": "2026-12-10T14:20+00:00",
  "feeds": [
   {
    "topic": "U.S. News",
    "feed": "NPR",
    "url": "https://feeds.npr.org/1003/rss.xml",
    "entries": 10,
-   "kept": 10,
+   "kept": 2,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. News",
    "feed": "CBS News",
    "url": "https://www.cbsnews.com/latest/rss/us",
    "entries": 30,
-   "kept": 16,
+   "kept": 17,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. News",
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/us.xml",
    "entries": 25,
-   "kept": 12,
+   "kept": 13,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. News",
@@ -35,106 +38,118 @@
    "entries": 15,
    "kept": 15,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "NPR Politics",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "entries": 10,
-   "kept": 3,
+   "kept": 5,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "CBS News",
    "url": "https://www.cbsnews.com/latest/rss/politics",
    "entries": 30,
-   "kept": 10,
+   "kept": 3,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
    "entries": 25,
-   "kept": 25,
+   "kept": 15,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "The Hill",
    "url": "https://thehill.com/policy/feed/",
    "entries": 15,
-   "kept": 12,
+   "kept": 2,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "White House",
    "url": "https://www.whitehouse.gov/news/feed/",
    "entries": 30,
-   "kept": 3,
+   "kept": 0,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Arizona",
    "feed": "Arizona Mirror",
    "url": "https://azmirror.com/feed/",
    "entries": 100,
-   "kept": 3,
+   "kept": 2,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Arizona",
-   "feed": "KJZZ",
-   "url": "https://kjzz.org/rss.xml",
-   "entries": 0,
-   "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://www.kjzz.org/rss.xml",
-   "http": 404
+   "feed": "Google News: KJZZ",
+   "url": "https://news.google.com/rss/search?q=site:kjzz.org+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 84,
+   "kept": 16,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Arizona",
    "feed": "Google News: Arizona",
    "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 89,
-   "kept": 24,
+   "entries": 100,
+   "kept": 19,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Vatican",
    "feed": "Vatican News",
    "url": "https://www.vaticannews.va/en.rss.xml",
    "entries": 50,
-   "kept": 11,
+   "kept": 5,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Vatican",
    "feed": "Catholic News Agency",
    "url": "https://www.catholicnewsagency.com/rss/news.xml",
    "entries": 50,
-   "kept": 13,
+   "kept": 6,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Israel",
-   "feed": "Times of Israel",
-   "url": "https://www.timesofisrael.com/feed/",
-   "entries": 0,
-   "kept": 0,
-   "error": "403 Client Error: Forbidden for url: https://www.timesofisrael.com/feed/",
-   "http": 403
+   "feed": "Google News: Times of Israel",
+   "url": "https://news.google.com/rss/search?q=site:timesofisrael.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 100,
+   "kept": 22,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Israel",
@@ -143,61 +158,127 @@
    "entries": 30,
    "kept": 0,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Israel",
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 3,
+   "kept": 6,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Middle East",
    "feed": "BBC Middle East",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-   "entries": 29,
-   "kept": 4,
+   "entries": 27,
+   "kept": 2,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Middle East",
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 2,
+   "kept": 3,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Middle East",
    "feed": "Al-Monitor",
    "url": "https://www.al-monitor.com/rss",
    "entries": 20,
-   "kept": 11,
+   "kept": 10,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Oil & Business",
    "feed": "OilPrice.com",
    "url": "https://oilprice.com/rss/main",
    "entries": 15,
-   "kept": 15,
+   "kept": 9,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
   },
   {
    "topic": "Oil & Business",
    "feed": "Google News: oil",
    "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 28,
-   "kept": 15,
+   "entries": 17,
+   "kept": 14,
    "error": "",
-   "http": 200
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Religion News Service",
+   "url": "https://religionnews.com/feed/",
+   "entries": 10,
+   "kept": 0,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "MinistryWatch",
+   "url": "https://ministrywatch.com/feed/",
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTPSConnectionPool(host='ministrywatch.com', port=443): Read timed out. (read timeout=25)",
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Baptist News Global",
+   "url": "https://baptistnews.com/feed/",
+   "entries": 12,
+   "kept": 1,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Baptist Press",
+   "url": "https://www.baptistpress.com/feed/",
+   "entries": 0,
+   "kept": 0,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Google News: church cases",
+   "url": "https://news.google.com/rss/search?q=(pastor+OR+megachurch+OR+%22church+leader%22)+(indicted+OR+arrested+OR+charged+OR+convicted)+when:7d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 58,
+   "kept": 3,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "Protestant",
+   "feed": "Justice Department",
+   "url": "https://www.justice.gov/feeds/opa/justice-news.xml",
+   "entries": 0,
+   "kept": 0,
+   "error": "404 Client Error: Not Found for url: https://www.justice.gov/feeds/opa/justice-news.xml",
+   "http": 404,
+   "checked": "2026-12-10T14:20+00:00"
   }
  ]
 }
