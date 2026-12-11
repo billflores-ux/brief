@@ -1,226 +1,6 @@
 {
- "checked": "2026-12-10T14:20+00:00",
+ "checked": "2026-12-11T07:35+00:00",
  "feeds": [
-  {
-   "topic": "U.S. News",
-   "feed": "NPR",
-   "url": "https://feeds.npr.org/1003/rss.xml",
-   "entries": 10,
-   "kept": 2,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. News",
-   "feed": "CBS News",
-   "url": "https://www.cbsnews.com/latest/rss/us",
-   "entries": 30,
-   "kept": 17,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. News",
-   "feed": "Fox News",
-   "url": "https://moxie.foxnews.com/google-publisher/us.xml",
-   "entries": 25,
-   "kept": 13,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. News",
-   "feed": "The Hill",
-   "url": "https://thehill.com/homenews/feed/",
-   "entries": 15,
-   "kept": 15,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. Politics",
-   "feed": "NPR Politics",
-   "url": "https://feeds.npr.org/1014/rss.xml",
-   "entries": 10,
-   "kept": 5,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. Politics",
-   "feed": "CBS News",
-   "url": "https://www.cbsnews.com/latest/rss/politics",
-   "entries": 30,
-   "kept": 3,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. Politics",
-   "feed": "Fox News",
-   "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
-   "entries": 25,
-   "kept": 15,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. Politics",
-   "feed": "The Hill",
-   "url": "https://thehill.com/policy/feed/",
-   "entries": 15,
-   "kept": 2,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "U.S. Politics",
-   "feed": "White House",
-   "url": "https://www.whitehouse.gov/news/feed/",
-   "entries": 30,
-   "kept": 0,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Arizona",
-   "feed": "Arizona Mirror",
-   "url": "https://azmirror.com/feed/",
-   "entries": 100,
-   "kept": 2,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Arizona",
-   "feed": "Google News: KJZZ",
-   "url": "https://news.google.com/rss/search?q=site:kjzz.org+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 84,
-   "kept": 16,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Arizona",
-   "feed": "Google News: Arizona",
-   "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 100,
-   "kept": 19,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Vatican",
-   "feed": "Vatican News",
-   "url": "https://www.vaticannews.va/en.rss.xml",
-   "entries": 50,
-   "kept": 5,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Vatican",
-   "feed": "Catholic News Agency",
-   "url": "https://www.catholicnewsagency.com/rss/news.xml",
-   "entries": 50,
-   "kept": 6,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Israel",
-   "feed": "Google News: Times of Israel",
-   "url": "https://news.google.com/rss/search?q=site:timesofisrael.com+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 100,
-   "kept": 22,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Israel",
-   "feed": "Jerusalem Post",
-   "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx",
-   "entries": 30,
-   "kept": 0,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Israel",
-   "feed": "Al Jazeera",
-   "url": "https://www.aljazeera.com/xml/rss/all.xml",
-   "entries": 25,
-   "kept": 6,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Middle East",
-   "feed": "BBC Middle East",
-   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-   "entries": 27,
-   "kept": 2,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Middle East",
-   "feed": "Al Jazeera",
-   "url": "https://www.aljazeera.com/xml/rss/all.xml",
-   "entries": 25,
-   "kept": 3,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Middle East",
-   "feed": "Al-Monitor",
-   "url": "https://www.al-monitor.com/rss",
-   "entries": 20,
-   "kept": 10,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Oil & Business",
-   "feed": "OilPrice.com",
-   "url": "https://oilprice.com/rss/main",
-   "entries": 15,
-   "kept": 9,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
-  {
-   "topic": "Oil & Business",
-   "feed": "Google News: oil",
-   "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 17,
-   "kept": 14,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-10T14:20+00:00"
-  },
   {
    "topic": "Protestant",
    "feed": "Religion News Service",
@@ -279,6 +59,226 @@
    "error": "404 Client Error: Not Found for url: https://www.justice.gov/feeds/opa/justice-news.xml",
    "http": 404,
    "checked": "2026-12-10T14:20+00:00"
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "NPR",
+   "url": "https://feeds.npr.org/1003/rss.xml",
+   "entries": 10,
+   "kept": 5,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/us",
+   "entries": 30,
+   "kept": 22,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "Fox News",
+   "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+   "entries": 25,
+   "kept": 6,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. News",
+   "feed": "The Hill",
+   "url": "https://thehill.com/homenews/feed/",
+   "entries": 15,
+   "kept": 15,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "NPR Politics",
+   "url": "https://feeds.npr.org/1014/rss.xml",
+   "entries": 10,
+   "kept": 3,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "CBS News",
+   "url": "https://www.cbsnews.com/latest/rss/politics",
+   "entries": 30,
+   "kept": 7,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "Fox News",
+   "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
+   "entries": 25,
+   "kept": 25,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "The Hill",
+   "url": "https://thehill.com/policy/feed/",
+   "entries": 15,
+   "kept": 7,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "U.S. Politics",
+   "feed": "White House",
+   "url": "https://www.whitehouse.gov/news/feed/",
+   "entries": 30,
+   "kept": 6,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Arizona",
+   "feed": "Arizona Mirror",
+   "url": "https://azmirror.com/feed/",
+   "entries": 100,
+   "kept": 6,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Arizona",
+   "feed": "Google News: KJZZ",
+   "url": "https://news.google.com/rss/search?q=site:kjzz.org+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 100,
+   "kept": 12,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Arizona",
+   "feed": "Google News: Arizona",
+   "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 100,
+   "kept": 24,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Vatican News",
+   "url": "https://www.vaticannews.va/en.rss.xml",
+   "entries": 50,
+   "kept": 2,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Catholic News Agency",
+   "url": "https://www.catholicnewsagency.com/rss/news.xml",
+   "entries": 50,
+   "kept": 10,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Israel",
+   "feed": "Google News: Times of Israel",
+   "url": "https://news.google.com/rss/search?q=site:timesofisrael.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 100,
+   "kept": 10,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Israel",
+   "feed": "Jerusalem Post",
+   "url": "https://www.jpost.com/rss/rssfeedsheadlines.aspx",
+   "entries": 30,
+   "kept": 0,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Israel",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "entries": 25,
+   "kept": 4,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Middle East",
+   "feed": "BBC Middle East",
+   "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+   "entries": 27,
+   "kept": 4,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Middle East",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "entries": 25,
+   "kept": 3,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Middle East",
+   "feed": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "entries": 20,
+   "kept": 17,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Oil & Business",
+   "feed": "OilPrice.com",
+   "url": "https://oilprice.com/rss/main",
+   "entries": 15,
+   "kept": 15,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
+  },
+  {
+   "topic": "Oil & Business",
+   "feed": "Google News: oil",
+   "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "entries": 21,
+   "kept": 14,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-11T07:35+00:00"
   }
  ]
 }
