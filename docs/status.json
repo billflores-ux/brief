@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T22:58+00:00",
+ "checked": "2026-12-20T01:50+00:00",
  "feeds": [
   {
    "topic": "Protestant",
@@ -62,74 +62,54 @@
    "checked": "2026-12-19T15:51+00:00"
   },
   {
-   "topic": "Vatican",
-   "feed": "Vatican News",
-   "url": "https://www.vaticannews.va/en.rss.xml",
-   "entries": 50,
-   "kept": 6,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-19T19:46+00:00"
-  },
-  {
-   "topic": "Vatican",
-   "feed": "Catholic News Agency",
-   "url": "https://www.catholicnewsagency.com/rss/news.xml",
-   "entries": 50,
-   "kept": 7,
-   "error": "",
-   "http": 200,
-   "checked": "2026-12-19T19:46+00:00"
-  },
-  {
    "topic": "U.S. News",
    "feed": "NPR",
    "url": "https://feeds.npr.org/1003/rss.xml",
    "entries": 10,
-   "kept": 2,
+   "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. News",
    "feed": "CBS News",
    "url": "https://www.cbsnews.com/latest/rss/us",
    "entries": 30,
-   "kept": 2,
+   "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. News",
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/us.xml",
    "entries": 25,
-   "kept": 1,
+   "kept": 4,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. News",
    "feed": "The Hill",
    "url": "https://thehill.com/homenews/feed/",
    "entries": 15,
-   "kept": 6,
+   "kept": 3,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "NPR Politics",
    "url": "https://feeds.npr.org/1014/rss.xml",
    "entries": 10,
-   "kept": 2,
+   "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. Politics",
@@ -139,17 +119,17 @@
    "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "Fox News",
    "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
    "entries": 25,
-   "kept": 3,
+   "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. Politics",
@@ -159,17 +139,17 @@
    "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "U.S. Politics",
    "feed": "White House",
    "url": "https://www.whitehouse.gov/news/feed/",
    "entries": 30,
-   "kept": 1,
+   "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Arizona",
@@ -179,27 +159,47 @@
    "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Arizona",
    "feed": "Google News: KJZZ",
    "url": "https://news.google.com/rss/search?q=site:kjzz.org+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 49,
+   "entries": 47,
    "kept": 2,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Arizona",
    "feed": "Google News: Arizona",
    "url": "https://news.google.com/rss/search?q=Arizona+Phoenix+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 96,
-   "kept": 12,
+   "entries": 100,
+   "kept": 17,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Vatican News",
+   "url": "https://www.vaticannews.va/en.rss.xml",
+   "entries": 50,
+   "kept": 0,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-20T01:50+00:00"
+  },
+  {
+   "topic": "Vatican",
+   "feed": "Catholic News Agency",
+   "url": "https://www.catholicnewsagency.com/rss/news.xml",
+   "entries": 50,
+   "kept": 0,
+   "error": "",
+   "http": 200,
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Israel",
@@ -209,7 +209,7 @@
    "kept": 4,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Israel",
@@ -219,17 +219,17 @@
    "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Israel",
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 1,
+   "kept": 2,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Middle East",
@@ -239,47 +239,47 @@
    "kept": 0,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Middle East",
    "feed": "Al Jazeera",
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "entries": 25,
-   "kept": 1,
+   "kept": 3,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Middle East",
    "feed": "Al-Monitor",
    "url": "https://www.al-monitor.com/rss",
    "entries": 20,
-   "kept": 6,
+   "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Oil & Business",
    "feed": "OilPrice.com",
    "url": "https://oilprice.com/rss/main",
    "entries": 15,
-   "kept": 2,
+   "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   },
   {
    "topic": "Oil & Business",
    "feed": "Google News: oil",
    "url": "https://news.google.com/rss/search?q=oil+prices+Brent+OPEC+when:1d&hl=en-US&gl=US&ceid=US:en",
-   "entries": 7,
-   "kept": 3,
+   "entries": 6,
+   "kept": 1,
    "error": "",
    "http": 200,
-   "checked": "2026-12-19T22:58+00:00"
+   "checked": "2026-12-20T01:50+00:00"
   }
  ]
 }
