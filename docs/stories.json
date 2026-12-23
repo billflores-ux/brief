@@ -1,6 +1,1545 @@
 {
- "updated": "2026-12-23T07:09+00:00",
+ "updated": "2026-12-23T15:43+00:00",
  "stories": [
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798040088.0,
+   "auto": true,
+   "head": "AI brain devices could enable \"mental surveillance,\" experts warn",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798039800.0,
+   "auto": true,
+   "head": "Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798039800.0,
+   "auto": true,
+   "head": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798039651.0,
+   "auto": true,
+   "head": "NYPD Christmas tree and menorah abruptly removed from office, then replaced: ‘A mistake’",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/us/nypd-christmas-tree-menorah-abruptly-removed-office-replaced-a-mistake"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798039598.0,
+   "auto": true,
+   "head": "SAFE Alert out of Phoenix canceled after missing woman turns up in Mesa",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KTAR News 92.3 FM (via Google News)",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yaGJXS2pNb3gyN1VQMW0tcjJHN3lIVGxiOERJZ1hKZGxlX1N2TGc0eUlwMC1oSXJRZFo4UEQ1VU82V2VXT2pJSDd2ZWtQQjdXMjc0Tk50TU4wWlRqT3N2Sk5XcXV1TWR5UzI2MUQ0TDl2c3Q2RFphUkhabGh2UQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798039597.0,
+   "auto": true,
+   "head": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "BBC Middle East",
+     "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798038940.0,
+   "auto": true,
+   "head": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR",
+     "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798038757.0,
+   "auto": true,
+   "head": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038660.0,
+   "auto": true,
+   "head": "Female bicyclist killed after being struck by semi-truck in Phoenix",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbzVvWElBc01XZlgxdHEzT21KSTBPTUU1bTIzTTJ4cUNWdWlrVjVPYkU1YUFYbDgxN2hBX0NMT3NHcm9JTFNPeDdRZWRjWUdqdDZlVGphUjF6WHRpN181X0ZlRzdQWktQSXkzZG5CV1ByWlFOZlBRemdpQkRod3BlUnpoX0t5a2FmRWx6RzNwbThCMTdFZGdzNmZFSWstVDRYS3o3MmlROEJBcEhwbkhacy13ZG9naC11ZGxkZ21BcngzWjRLNWJVV1Fla2dMWmEta2Y1YmktTEVRdE1mdjVYeDItNDViRFp3aUE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038582.0,
+   "auto": true,
+   "head": "Bundle up AZ!",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk14YnhsbmFwd2cxeVdqbHZ0YzY1UkZvSUJvODNObkFyN0liQlJ6cHJPWVRLYzZQb0ZaeW5OQl9tUmRadHRUTEFPQXNaV3Fudy03WmlZRWNXTUhYV05ZVzNoV1hSNW80Y2hOd0d5UWwyd2xTUDBnR3hYekFoSWdPaXF1ZERIV2UzNXpsN2dyOTh5NGtnYkk1UnhJcHVEb2xKTnc?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038582.0,
+   "auto": true,
+   "head": "Police identify dead body found at west Phoenix residence",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQanJ3NmJhY0VHbk5fd2V0TkswNWQzaFB4MjZ0Qkprb2Vad0VnUjJSVmRTS2U5aVVPd2o5ODRybUczU05FWVJmVXdneG9LcmxfdUJESllZLTZKbmNUYlVlZ2RSZnYxOC1LMncxM1o3b2xmbUJKUXFjZW9vX3ZRT2JSTjZvS1hDd05TX2VrSnA4Mm1oSnFmYmFRS0J2TWpObTJnSEN5RzZFNXJHdmtPSVdZNnVpTWU1R0RFMFN0NzJLUF9xeWpyWUktSjBjcVBOYVdTb1hWQ1Fn?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038447.0,
+   "auto": true,
+   "head": "Is Devin Booker currently the best shooting guard in the NBA?",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Burn City Sports (via Google News)",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRExlbjFETHNyczRjTVo4NG0zYnFZcEF3emxhUFBLRXBVc3hHR3pxcV9WQTViUEd3c2hVRmo3UWtCdnRBZFJsT054bXpJWHFXa1F2WWJZU2tBTkgwdHRpcGtMdmd6UHpvS1FOMjJHVDRLaE43X2pGUkNOZXdNbEt1dQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798038419.0,
+   "auto": true,
+   "head": "US forces strike alleged drug boat in Caribbean, killing 2",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/policy/defense/6299082-us-forces-caribbean-drug-boat-2-dead/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038366.0,
+   "auto": true,
+   "head": "How assumable mortgages offer relief for Phoenix homebuyers",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "AZ Big Media (via Google News)",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkJOS1o5enJpUDY2YjY3LWg3N1ZaajZnNi1oczhONGtfWE5iTFV1U0VBdjNNaFMwbDVNY0pyZFV5RkNoMkVlaW9pNVJkQ0RScWFzNUd0SGNBdzcyalJMcGgzU2xPaS00UUVkUnZVRHVQQ0lJXzZvTzBzeXMzOUdHZVlHRXBWX1pUWWFXZWJlS2xQM1J0czk0V0NRZw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798038180.0,
+   "auto": true,
+   "head": "Indian archbishop denies urging Christians to join political party after interview row",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798038004.0,
+   "auto": true,
+   "head": "Deadly storms rip through U.S., damaging homes and causing travel delays",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/video/deadly-storms-rip-through-us-damaging-homes-and-causing-travel-delays/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798038000.0,
+   "auto": true,
+   "head": "Our immigration system is stuck in the past. Congress should give it a reboot.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/opinion/immigration/6297491-skilled-immigrant-pipeline-growth/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798038000.0,
+   "auto": true,
+   "head": "Today in AZ on the 12News Streaming App",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFJlQk9TVGJ2LXhLRlR0ZzRiMzRKQ2ktUHBOb19xVUExNTJYTU1acVA0eW9MMm83Zk1oLU85SUN3UXpNVnhESE4xTFdGTURRQVhDaGNvV3REUlZyUjFIU0xhckRGb25oeUtBZ0ZFVWtpUjczQzZFLS1TSFdzNkRFN0swbW8yTThEVGd3NWphaVZRZzFJbjM2OXc5UkN3N3hiNlpqLXQ3M0ViRUQza0NDS1BFODdXTjhHeTduQ1pjM0xVNU0?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798038000.0,
+   "auto": true,
+   "head": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798037992.0,
+   "auto": true,
+   "head": "Trump eyes Red Cross building for White House complex: What to know",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798037729.0,
+   "auto": true,
+   "head": "Nonprofits sue IRS, Treasury Department over restricting immigrants’ access to tax credits",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/regulation/court-battles/6299190-nonprofits-sue-irs-tax-credits-immigrants/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798037490.0,
+   "auto": true,
+   "head": "Trump remembers Clint Eastwood: 'The coolest of them all'",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 23",
+   "ts": 1798037213.0,
+   "auto": true,
+   "head": "How 2028 hopefuls are laying the groundwork for White House bids",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798037206.0,
+   "auto": true,
+   "head": "Arizona weather forecast: Phoenix under freeze warning ahead of chilly Christmas",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UUkNkMzlURjVzMG5WU29UOEgzLXdBZEYtbXloSFZxMWQtRkJ2TC1UbDIyeUM5T1dIZzRYa1dUaVVjZlNaOGx0eXcydW9HZEQ5dlhQZHhUVWtidG5fRzh1WGM3UkpRdTdLUEVOVFZoSkMtTWdQU2w40gF8QVVfeXFMTU9qc3RSdEJDallQd3g4UTJZbDNVSUhBVFpOSG1vcmxJb3B2VEtNMldVaWxTeTE1cTJpRVlTXzg5bnJUdFJGa2g0VXp5RGV1M25jOUxSOWVnNUpSTEdJRlJCSC1aSFFzVnpiTk9zT2x5SUdlZmE3enBjcU9ZRA?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798037189.0,
+   "auto": true,
+   "head": "Analysis-2027: The year of unfinished wars?",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/analysis-2027-year-unfinished-wars"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798036800.0,
+   "auto": true,
+   "head": "Surprise Squad gifts $5K to Arizona nonprofit bringing diverse books to students",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "AZ Family (via Google News)",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTE4S2hyQm9VTGMtdWhUXzJGOG5KNWhUaWt6MjVoT2VNWHY5Wi16d1hibkZPVVVzdlFBeGFtV2ZieVpXbDY1X1dtN1NXVkhoelZDYlJnYkxlTVd1NmZZR2IwdFZVWFZTaFBhMGxSWXNhU3dLMVdQWE5JdEpsUnJ3X3JYTklfOHh3czI2SzF1UFMwTkdsTlRDR3RMSUl0REIxbGd4UEJkMlJiZEFkTi1v?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798036114.0,
+   "auto": true,
+   "head": "Phoenix braces for coldest night of the season",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10bFZKbXFlUFU2M1VxclNpbklIWU5hSGtnako5UEVNRExsODAzamVMdER4TzZVMWtaYnpWcE82MzlreVdLTmpOOVZLOUd0UHRPR2R4S2RFd1NfdXhCM2RUSkhYOXY3QdIBa0FVX3lxTFBTNzgyT2F5Z3BiNXBsaGUxN1hKV2FFbzNEcGtrUURoTzdRbDJWcmlCOW1xNjJ1aWljOVdmS09pLUJtblIySzJHcUtoUGpKb0R1YUZ1ek9MTVhJRWVCSlpsVjN3a0ktY1Q2NTMw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798035836.0,
+   "auto": true,
+   "head": "‘I became in love with Christ’: Rock legend Alice Cooper shares his faith with EWTN News",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/world/us/i-became-in-love-with-christ-rock-legend-alice-cooper-shares-his-faith-with-ewtn-news"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798035410.0,
+   "auto": true,
+   "head": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798035180.0,
+   "auto": true,
+   "head": "ICE fires officer who fatally shot man in Maine",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798034820.0,
+   "auto": true,
+   "head": "KJZZ's Sun Up for Dec. 23, 2026",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGJOWldRWkhWcGVwWVZnNHNQanlVOWJqMk9KdmJfSFBUek5RMkFOTGlQb2xQMW03ZkV6TkNLcFZ5Q2YzUGEzd3NaYjhvZmdYSWZhVGFzNlpEdHpJc18wcGd3OU5pa1JhUF84b0NweUZhM1dySkNiUXAtcGJMZVdPamFKTmJXRUp3?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 23",
+   "ts": 1798034456.0,
+   "auto": true,
+   "head": "Nearly every state saw naturalized citizenship numbers fall this year",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Mirror",
+     "https://azmirror.com/2026/12/23/repub/nearly-every-state-saw-naturalized-citizenship-numbers-fall-this-year/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798034413.0,
+   "auto": true,
+   "head": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798034400.0,
+   "auto": true,
+   "head": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798034074.0,
+   "auto": true,
+   "head": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798034068.0,
+   "auto": true,
+   "head": "Iran's detention of British couple arbitrary, UK Foreign Office says",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "BBC Middle East",
+     "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798034019.0,
+   "auto": true,
+   "head": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798033667.0,
+   "auto": true,
+   "head": "French students from Jewish schools ‘volunteered at Israeli bases’",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798033271.0,
+   "auto": true,
+   "head": "Oil falls 3% after Trump says no immediate plans for Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/oil-falls-3-after-trump-says-no-immediate-plans-iran-strikes"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798033080.0,
+   "auto": true,
+   "head": "Vicars of Northern, Southern Arabia urge Christians to work for peace at Christmas",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/church/news/2026-12/vicars-northern-southern-arabia-christmas-messages.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798032305.0,
+   "auto": true,
+   "head": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "BBC Middle East",
+     "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798031808.0,
+   "auto": true,
+   "head": "IDF chief tells new pilots they may be needed for action soon, hinting at war with Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZExtUmhuQTJMdklfTmZSZXA2QjZIb0tWcnM3SktmUlp4MktkYVpwRF9rZkpwdHoyeTBsdG5SSGItUDdIN0dGTVE1Vm9BS2xhR0JESXgxcUlLN3Fsckg5cGlNMlplZjMzSDVRRFBsWHNiOWRyaGFvNThhQnFvNmdvUllYZDhuV3FzWEp1Q0ZpeGIzTElWaGVvekloa21mdUFUS3dIZzlVblUwcE9nMS1xeDZGZ01oOEpWRXMwRzdBZVBQUGRIUkptU1hLMXg?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798030800.0,
+   "auto": true,
+   "head": "How the ‘posadas’ before Christmas in Mexico originated",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/world/americas/how-the-posadas-before-christmas-in-mexico-originated"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798030800.0,
+   "auto": true,
+   "head": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798030692.0,
+   "auto": true,
+   "head": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798030520.0,
+   "auto": true,
+   "head": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798029995.0,
+   "auto": true,
+   "head": "Israeli strikes kill five people in Gaza, health ministry says",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/israeli-strikes-kill-five-people-gaza-health-ministry-says"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798029995.0,
+   "auto": true,
+   "head": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798029995.0,
+   "auto": true,
+   "head": "Beirut blast victims hope new politics will finally bring justice",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/beirut-blast-victims-hope-new-politics-will-finally-bring-justice"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798029995.0,
+   "auto": true,
+   "head": "Hezbollah steps up anti-government protests in Lebanon",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/hezbollah-steps-anti-government-protests-lebanon"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798029738.0,
+   "auto": true,
+   "head": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798028077.0,
+   "auto": true,
+   "head": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR Politics",
+     "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798027200.0,
+   "auto": true,
+   "head": "Diocese of Arlington reveals ‘building kit’ to mark 200th anniversary of St. Mary’s Basilica",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/world/us/diocese-of-arlington-reveals-building-kit-to-mark-200th-anniversary-of-st-mary-s-basilica"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798027200.0,
+   "auto": true,
+   "head": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798026386.0,
+   "auto": true,
+   "head": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/spain-boycotts-2027-eurovision-contest-over-israels-presence"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798026110.0,
+   "auto": true,
+   "head": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR Politics",
+     "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798026108.0,
+   "auto": true,
+   "head": "Kiryat Ata man to be indicted for allegedly threatening to kill Eisenkot",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2R5Tzd5MlZ2LTJwUlh5bUZGeDVGV0pMZDBRWkR0OWFPc0hpajVCbnhpRkJXUWFTN01BN19uU0xwWHBXeFg1dlluMlRqVVd2bm5IVlF5SnhTd1UwUUU3UFQtdUFBdnJjbUVlcjlSaWJSZjhDRFF1amk3Qmx3cG4xRmxnUHp5TEVnSlZidkpJbGY1MUg2QktHamE4ZDROUDYtZFNnSnBhdjlHc2ZrSmYzNzI3a2VQNnVFLVE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798026103.0,
+   "auto": true,
+   "head": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR Politics",
+     "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798025520.0,
+   "auto": true,
+   "head": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "EnergyNow.com (via Google News)",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUxNUENTRTdZODMtazRXVlNZY2lQTjV5X2FQVXM5a3pNQW81b3U0enRCN1ZYWG85OE0tTzY1YXNseEQyZDlubG8zU1ZYMU9MTXU3aks5VVVhSGp2d1lGWTU2N21vdTV2VlBaQ2xNWXJ0UDBVRnIwOHExWUJHUG4yM1MtYndMNmVnM1J0Wk9ZVGxEQXdkYWNldzMxQldmazN2SmMtVFJOVTFBR2ZQUktsVzMyb09xYlFTQTA1ejZEQlVMM2c?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798025220.0,
+   "auto": true,
+   "head": "Cuba-US tensions: Archbishop Coakley calls for peace and dialogue",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/church/news/2026-12/archbishop-coakley-usccb-appeal-peace-dialogue-cuba-us.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798025049.0,
+   "auto": true,
+   "head": "Spain says it’s staying out of Eurovision to protest Israel",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFUtMWxBV2dWSV9vMnk1ZXFPMUNEUjBRblRWWFFpQXk5WVppQkRkdEt6cFJzVlUwQUJ1RFdCOERrT2dWQ2JNajVaQzhoeHpuN1NSeGMzanlHb1RQMktIbzQ4cXZwNXBOYUFWYWN0V1NQSHhmaVRPeVhoWmZ3N1VDN0xqX0c2VXZSWm9iOTdPNklUOE9BSkQ0c2hUUVQzc2xZZnN1RndvNA?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798024399.0,
+   "auto": true,
+   "head": "Pope Leo XIV: Christmas reveals God’s search for lost humanity",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reveals-god-s-search-for-lost-humanity"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798024340.0,
+   "auto": true,
+   "head": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798023655.0,
+   "auto": true,
+   "head": "DeSantis delivers crushing blow to Dem prosecutor with just two weeks left as governor",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/desantis-delivers-crushing-blow-dem-prosecutor-two-weeks-left-governor"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798023638.0,
+   "auto": true,
+   "head": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798023618.0,
+   "auto": true,
+   "head": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798023610.0,
+   "auto": true,
+   "head": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798023600.0,
+   "auto": true,
+   "head": "Relic of Christ’s manger, preserved in Rome, makes tangible the Incarnation",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Catholic News Agency",
+     "https://www.ewtnnews.com/vatican/relic-of-christ-s-manger-preserved-in-rome-makes-christmas-tangible"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798023180.0,
+   "auto": true,
+   "head": "Papal Almoner: Christmas changes the way we see the vulnerable",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-papal-almoner-archbishop-marin-san-martin-interview.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798022808.0,
+   "auto": true,
+   "head": "Report: Israel warned Beirut it could resume war if Hezbollah protests threaten to overrun regime",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVUNrQ3BWSFljdXZ1X0xZTmg0SkFjTlhyeHBfZVhJdXE0V3o4SDRvSjhCdHpCd29Ka0E2QS1yS0NaVEJINWc3N0RYWmJDTmhGbjJMWUJndHBtc191OTZYSlBkNXlqOU5iMzg2Zi1ZTFRXUVpQbmtxYUF0Z2tvaVNuYXFBbGUyVVJiczlpNlZRMmhqaE5IOUh3Rnk5bFpkZ1c5bVI3Q2QzUWRWREZoQi1oY1RPZjlnUi1CSHh0b0hTbDNjYXpLdU5CbXA5MVBpandrX1lFcXJ1QmViQQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798022808.0,
+   "auto": true,
+   "head": "IDF confirms strike on underground Hezbollah missile plant deep inside Lebanon",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGctS0pyQ0NPaU1RYzAzQy1XdGhpSk42Z3VpSE8tTnlyMFc2R1BKWXVrSXdXb3NIcmRtNzhNYko4MDZIQ3BmUklrOENEUG40Nm4zanZkSUl1SVRIQ3RrVjNxOXFQWU4tNXF5UnBBbFkwT3JBVGFCbzFBeTlaMkFUQ3NUZDIyZ0xLNTlMVWUwNkxZYWpEZkE3YVVVZ3g3ZF9QTU1ZRVktbXRkcjlMVENJQUx6ZEFBRDR0NkEtT3JrcXdRdw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 23",
+   "ts": 1798022345.0,
+   "auto": true,
+   "head": "Israeli attacks kill at least five people in Gaza",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798021824.0,
+   "auto": true,
+   "head": "Israeli bus drivers threaten strike after Arab colleague attacked",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 23",
+   "ts": 1798021824.0,
+   "auto": true,
+   "head": "Hezbollah supporters block Beirut roads as protests ramp up",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-beirut-roads-protests-ramp"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798021800.0,
+   "auto": true,
+   "head": "West Bank: Taybeh’s Christians prepare for Christmas rooted in hope",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/church/news/2026-12/west-bank-taybeh-s-christians-prepare-for-christmas.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798021380.0,
+   "auto": true,
+   "head": "\"The Chosen\": Season six explores human dimension of the Passion",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/world/news/2026-12/the-chosen-faith-compassion-and-grief-at-the-foot-of-the-cross.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 23",
+   "ts": 1798020504.0,
+   "auto": true,
+   "head": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798020000.0,
+   "auto": true,
+   "head": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "vat",
+   "tag": "Vatican",
+   "time": "Dec. 23",
+   "ts": 1798018800.0,
+   "auto": true,
+   "head": "Pope at Audience: Let us be filled with wonder at Child Jesus",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "Vatican News",
+     "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798015200.0,
+   "auto": true,
+   "head": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 23",
+   "ts": 1798011300.0,
+   "auto": true,
+   "head": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
   {
    "sec": "az",
    "tag": "Arizona",
@@ -1853,6 +3392,25 @@
    "sec": "oil",
    "tag": "Oil & Business",
    "time": "Dec. 22",
+   "ts": 1797966607.0,
+   "auto": true,
+   "head": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "EnergyNow.com (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXYxa3Mxc0NJMGoxLXFWRUxaZTZSU1NVQ0pqMDhXR1JmNEVpZm4xV1U4Qzd1eVduMkdSaGR5RTNDaWtmNFg2eHN1NlVwVEkzaWcyRVBHNENvNTF1YmNhSjB2UjVhVm56V0M1YWN5M0NPa0ZuVVJnTUFSeWRYLWV1V1FaenlLdlZoV19IaHQ0NUpabGN4WnZlQlJiSkZRNHZBUm82SVdlZFVaUQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 22",
    "ts": 1797966599.0,
    "auto": true,
    "head": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
@@ -1926,6 +3484,25 @@
    "note": "Automatic headline, not checked by a person."
   },
   {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 22",
+   "ts": 1797965764.0,
+   "auto": true,
+   "head": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "EnergyNow.com (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
    "sec": "usn",
    "tag": "U.S. News",
    "time": "Dec. 22",
@@ -1959,6 +3536,25 @@
      "out",
      "Fox News",
      "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 22",
+   "ts": 1797965630.0,
+   "auto": true,
+   "head": "OPEC is Likely Loser in Gulf’s Post-War Race for Market Share: Bousso",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "EnergyNow.com (via Google News)",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3Y0RGFzY3NRTGE3dUVKMXBoUW1KczREQ0lva202bDNPUWFieldnY1BqRGNzWFZEaEU5c2h2VWhYTmNiZzBCRDBWc1NxNzhRS2NmQy1oZi1ESlBwYkNVUmxmS1drem1SeTZWcm5IZkVhRzVZUVFtVmtCOG5jaDdrR0sySW5DZS1hZ3hCamZMTmtMbm9wTGphSUFVVnQ5dVE?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -30700,1336 +32296,6 @@
      "out",
      "Fox News",
      "https://www.foxnews.com/politics/im-only-outsider-diplomat-decades-long-trump-ties-makes-unlikely-play-lead-un"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797435820.0,
-   "auto": true,
-   "head": "Robert Edward Woolley Obituary - The Arizona Republic",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "azcentral.com and The Arizona Republic (via Google News)",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92RXlmX3J3aEpfSEJhRElQazB1R1JKeUdUeHBjdUI1TThzSTcxam9IRk1rX3JmOTlMLUgwelo1bnFpeGdwRDJJTi1IWVZacERXYlhESFBiUGEzWV9l?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797435694.0,
-   "auto": true,
-   "head": "Soldier who made $400,000 on Maduro bet takes the stand",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797435541.0,
-   "auto": true,
-   "head": "Supreme Court tosses ruling against Alabama GOP House map",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797435264.0,
-   "auto": true,
-   "head": "Immigration officer who fatally shot Alex Pretti acted 'outside the scope of his duties': Attorney",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/state-watch/6284473-minnesota-renee-good-alex-pretti-shootings-dhs-force-attorney/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797435049.0,
-   "auto": true,
-   "head": "‘We are outgunned’: AI cyberattacks expose weak defenses of Arizona and other state governments",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Arizona Mirror",
-     "https://azmirror.com/2026/12/16/repub/we-are-outgunned-ai-cyberattacks-expose-weak-defenses-of-arizona-and-other-state-governments/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797435004.0,
-   "auto": true,
-   "head": "Watch live: Pirro outlines probe of major banks over political debanking",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797435000.0,
-   "auto": true,
-   "head": "Beyond Narcan: Could naltrexone stop opioid overdoses before they start?",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/opinion/healthcare/6282321-expanding-naltrexone-access-treatment/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797435000.0,
-   "auto": true,
-   "head": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797434964.0,
-   "auto": true,
-   "head": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "prot",
-   "tag": "Protestant",
-   "time": "Dec. 16",
-   "ts": 1797434855.0,
-   "auto": true,
-   "head": "Bill Gothard, Disgraced Ministry Leader, Dies at 92 The IBLP founder's seminars reached millions, but allegations of abuse overshadowed his legacy.",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "MinistryWatch",
-     "https://ministrywatch.com/bill-gothard-disgraced-ministry-leader-dies-at-92/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797434829.0,
-   "auto": true,
-   "head": "Supreme Court to decide constitutionality of high-capacity magazines ban",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/regulation/court-battles/6284551-supreme-court-high-capacity-gun-magazine-ban-case/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797434557.0,
-   "auto": true,
-   "head": "China says Trump told Xi US is 'willing to export more chips'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 16",
-   "ts": 1797434404.0,
-   "auto": true,
-   "head": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/us/san-francisco-woman-threatened-kill-off-duty-federal-agent-fatal-shooting-video-shows"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797434256.0,
-   "auto": true,
-   "head": "Israeli shelling kills 2 UN peacekeepers in Syria, wounds 15",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797433820.0,
-   "auto": true,
-   "head": "OPEC Chief on Qatar LNG, Oil Demand and Energy Security - News and Statistics",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "IndexBox (via Google News)",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVE0QmZ5ZzhrYkNtaUlzLWxmdU9zY24wZER2NmFZSzlhQV9PUUM2TVVCYU5uU21rY2dkLTJkWi1CR2Q0a2EzN1BOODBSZ1QtOVJsazdLSlp6YVZ2Mmxra3k4Rm9VbXU1SU53VDVway1DeTFneVhLeGlRZ3BuU2Y1b3VyTnB5ZzV6ZURLbG5hR21Bd2xfRGZUUHV3?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797433704.0,
-   "auto": true,
-   "head": "When will Vice President JD Vance speak during Turning Point USA’s AmericaFest 2026 in Phoenix?",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KTAR News 92.3 FM (via Google News)",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbkM0OGpEVkZtZk5LSjlmQ1VSSU5MWlRpMkxTVXZxNkRVUjdMNjlRMFlEQjBZTFRPV2Vobkp1QmNWd0lCQVRERGt0eWZpSVRReXdHbXlJUmNNWnAzNzdOMFBidXFzODNucFAwV1ZJeWxVOXQtejV5V3pVVG8wdEt2NGpzc3oxenVtVU1wV0I4cmloZXdn?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797433200.0,
-   "auto": true,
-   "head": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797432867.0,
-   "auto": true,
-   "head": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797432796.0,
-   "auto": true,
-   "head": "Israel ‘inadvertently’ fires on UN post in Syria, UN sources say 2 killed",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797432780.0,
-   "auto": true,
-   "head": "Hindu artistic tradition inspires Nativity scene in Vatican exhibition",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/vatican/hindu-artitstic-tradition-inspires-one-of-100-nativity-scenes-at-the-vatican"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797432389.0,
-   "auto": true,
-   "head": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/erdogan-says-turkey-talks-indonesia-russia-over-defences-it-aims-offload"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797432389.0,
-   "auto": true,
-   "head": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/erdogan-says-turkey-will-see-if-new-israeli-government-abandons-brutality-gaza"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797432045.0,
-   "auto": true,
-   "head": "Arizona weather forecast: Sunny through the weekend before rain and snow chances arrive",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "FOX 10 Phoenix (via Google News)",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHQ25iM0g4ZnNIVlFQSkJvSVVOaUM3eWpLa2RoN3o4bzdnYld1endvNXlibFVtVk81U2pCTHI5b1UyZEpNVjFYTHRDOGJKUkRUaEVQZ0lZMVBOdnRNYnJKaVFhUllHRWwyLTVBNElsV2xSNC1ucE5z0gF8QVVfeXFMTmRuVHczSUo1NHJJMndRZHRCOWE5VlZrUEJvb0t3UWp5aHdacjF2N3FKMmMwS1JDWTZ2NkVTdkl6YVpyM3psNXFSVElGMmF0d0F6dnRHT0F4R0xsQWZUTG5rZlZ4RXFRNEdCekgtR2FVZ04yNXF3UXNETF80NQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797431400.0,
-   "auto": true,
-   "head": "Europe's Gas Price Drops Below €70 for First Time Since September",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797431159.0,
-   "auto": true,
-   "head": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797430898.0,
-   "auto": true,
-   "head": "Bacon: Trump 'seems to be a defender of Putin'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/house/6284067-don-bacon-donald-trump-vladimir-putin-russia-ukraine-war-g20/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797430391.0,
-   "auto": true,
-   "head": "What are the Eastern Churches? Pope Leo explains their importance for the entire Church",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/vatican/what-are-the-eastern-churches-pope-leo-xiv-explains-their-importance-for-the-entire-church"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797430276.0,
-   "auto": true,
-   "head": "Watch live: House panel weighs US-China competition amid AI race",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/house/6284110-watch-live-house-select-committee-us-china-competition-ai-nvidia-scandal-mccartthy-sullivan-trump/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797430260.0,
-   "auto": true,
-   "head": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797429825.0,
-   "auto": true,
-   "head": "Golan: Israel to update policies for Palestinian prisoners 'as soon as possible'; rights violations will be dealt with",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOalg3VDN5eE1nWjdrSEZ4S25BamlkMlJ0ZUg1a3B6UENfOW1TTUJ0bkJUNzlPM3d3VWFVd3Q1bV9fVUdGckRxVjdqcDRVdkY0RDViS3dPYkFqcmgyTmxjYlZQVG1jcEZ1b1J2Yy1ubTJ1TGxPLUdmQ2lyNXJyQllhV25NbWpYRGhqU0NnNGh3ZjdmdmNzeXdtcmd6NFpQb2x2MWhUMWFHcjdHZDZxTWFWR041OGpmbXZBeHRpanVFeF9xWFRNNzVmSkhSNVVUeWZ5dVNqUW1DeGNFLWhBYlYwY2d4aFR5d3pUcHJpSzlFTWF6QQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797429631.0,
-   "auto": true,
-   "head": "Videos - Arizona Lutheran Academy Coyotes (Phoenix, AZ) Girls Basketball",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "MaxPreps (via Google News)",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUDI5U0JfcUVIX0Nldl9DWk00STl1ZWZOck53X2FKTnN0TG9NU1hfSVZKZVdTZEJCTDFrQXJ1MER3VFgwd1lvM1p5dTBEeWhaYU9zTGlIT3o2NjRxb085cWxMVkgtMFJwTUJXTUk5RVBPM21ZZXFJR2otaU1jOW1PRzFHcS1mUTZXVlc2ckhWak1hSkZrRE04eWFzMjRUOFNBclRfM0MxTDFCVjFZbGYwQUpGOU1ITTZCWnlSMFlWYVF0SVZIOWU5RV9NUnM4VEpGQXFwNmxZZ2l6Y2NY?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797429480.0,
-   "auto": true,
-   "head": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXRjZzhPUlhzNUdLdTFhQXRNdGw5aVFTaVpxV212S0hNLTY5b21NaXZFSEMzSDFjM0RHeGJoc1lPQS1maVV4a1U2OUI1N3BVSEFWTkRmbUtnNHg1WFRUSklKaUozeGRkLXdoLXhraHdmTnZhd0tmN0lqMHpGZEVZdWpoREtrQjRiVTVGZ2F6OU5hSWhNd0FJc2FUYjh4eG00emR3WkY5Zi1KRms0R1hibU5B?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797429436.0,
-   "auto": true,
-   "head": "Sylvia V. Rodriguez Obituary - The Arizona Republic",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "azcentral.com and The Arizona Republic (via Google News)",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYYTBVcHFMUlA0cnlrUzA3c0ZiVm1sU0l6b0hjaFIzLWJTblUtYk9rc0FJcHFqU2hnNndTNEZFSnRnUTdUaFVSQlh5ZXhuX0FiQllfR0lfOE8xckUx?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797429415.0,
-   "auto": true,
-   "head": "William Kinnerup Obituary - The Arizona Republic",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "azcentral.com and The Arizona Republic (via Google News)",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WV181NW5lSkNfVXpVYXlsZmNnNXQwNUJ4clRtYlFDWVdDbkxKQzNRSDM2anpBdnFIeGpWZGRGblVtVUdlMG1ERUtCSUM2TWNWdlgxUTBsMHVVay1h?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797428836.0,
-   "auto": true,
-   "head": "Live updates: House fast-tracks NDAA, FISA extension; Trump faces Epstein bill deadline",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/administration/6283770-live-updates-trump-house-ndaa-fisa/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797428478.0,
-   "auto": true,
-   "head": "Think tank's drug smuggling report derailed by critics over what its own chart proves on illegal immigration",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/think-tanks-drug-smuggling-report-derailed-critics-over-what-its-own-chart-proves-illegal-immigration"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797428444.0,
-   "auto": true,
-   "head": "\"Arizona Coalition\" named for colors of Belgian political parties",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Axios (via Google News)",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ01Nd1hvcEFJMndpQTRvdV9USS1RN2VLUUN0TTVzNERUSTZFNC1YOHJxYklCMHZQRXpYeUFDWUNDNjlBUGZ1WG5WbHhZOEJZUjBFZ21fX3p6TnQ1UTMtOFZjTnJVeF94RzFVbUZYN2d0WWRWUnJVTko2UGtnOUFRanRXbkpEZUhNLW00bGNsZzBkR05RVjE3LVJSTQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797428279.0,
-   "auto": true,
-   "head": "Syria, Saudi Arabia to begin military training as Yemen war intensifies",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/syria-saudi-arabia-begin-military-training-yemen-war-intensifies"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797427800.0,
-   "auto": true,
-   "head": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797427431.0,
-   "auto": true,
-   "head": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797427228.0,
-   "auto": true,
-   "head": "Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/oil-rises-iran-blockade-challenge-tanker-attacks-iraq-and-saudi-arabia"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797426587.0,
-   "auto": true,
-   "head": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797425615.0,
-   "auto": true,
-   "head": "Zelensky says he'd be willing to step down if it would end war",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/policy/international/6284038-volodymyr-zelensky-russia-ukraine-war-elections-step-down/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797425580.0,
-   "auto": true,
-   "head": "Phoenix area basks in sunshine before possible cooldown",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "AZ Family (via Google News)",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3FLczJrM2FGRjJfa3U4dlF1UThPcHRMSHVGdTJRRktNWWtLVmd6T2xNYmp2X0k0V2xmRGJFSzdienR2VkhjNDRJZzdoOG9wUUVwbDYxN0VDY3RnZks3S3pfVXg1dWpmcGNpNGhZMkNBNkYxZ01YZVRJZFdIV1lDcGdaZ2txa3NaT0p0UGlBMHFJRnM?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797424578.0,
-   "auto": true,
-   "head": "Iran says it has begun to break the US naval blockade: What are its options?",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797424497.0,
-   "auto": true,
-   "head": "Eisenkot and Huckabee to meet ahead of prime minister’s US trip",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0g5Zy0yNG1qSURRU3pKV2J0d01UcW1ZdHQ5dDMwcUxXbGlZYUNzU29kdFdwS1lHblJZRzNwckh3WGE5a2hsNDVvX1hNTjZVcjBHdW5Tek12OWFvRTAzN1A0V0g4aTRfYU5hTTA0RmJYRXpVVGhBSldFek1HQWNkX1AwMWtRel9WcThnVzBFcWNHWDYyN3ppQ0lfX1F6VVlaZHpCN3RUWmQ2MGNN?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797424400.0,
-   "auto": true,
-   "head": "Recap 2026: The Year in Crude Oil",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "www.engine.online (via Google News)",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oLXNHQjllVWl1cWliaTluRHZLMk1KOW0zOGdQUUVwdnI5TXpzN1NqU2htZVdVVkhXdU5PSUZObzlxdzNZT3BwY0pjNVk1UWVibjAyVnZWS0oyRjRkX3Fib0w1dVRXeGROSzBjM09SeVU0M2lROTU0?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797424228.0,
-   "auto": true,
-   "head": "In Eisenkot's hometown, pride over Israel's first Sephardic PM",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/eisenkots-hometown-pride-over-israels-first-sephardic-pm"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797424200.0,
-   "auto": true,
-   "head": "High LNG Prices Keep Asia Hooked on Coal",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797424197.0,
-   "auto": true,
-   "head": "Lapid hosts UAE ambassador for first meeting since taking office",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVk1cHd6aFdzbjRMWEdZbEVTblctZkFFMFlUd1lSLXJZcGN2dDBqZ1VyVUxSTEl6RzBmRnA3a3h4eHNubl9EU2VCMklLdTVyU0hBbTdYaExfQWFjeExjbElJeldDYVdIVzhua1RpUWdBMldVTFM0Uy1RSTBEaHdfMFFJSmlEdUczQlFfRl9BSFJjZ3lKN3VhUjNfV3kxenpSTnMzTjUySVhQdnEwN2pz?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797423699.0,
-   "auto": true,
-   "head": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "NPR Politics",
-     "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797423660.0,
-   "auto": true,
-   "head": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXpMR3V6dElPMkp5Z3JpU2RuSkw1Wmk5T05ZRlU4MGE4eE51SHhwa3lCNUdqd0ZLaElVWl93cWo2Tks5dWxQSG51X2xuVV9lSXRaTnRmbF9nRXlOTjJKbklubHJUbFZjMmZBbURsLTRYdjZGMThJQ3NHYXZMaDlxMlBPZ1QybHpBUU5idVc2ZjFyY1BLcWtZTC01dnpJTTNYaHNhTUtibml1NnJiWDVnNzY0WFZ1dw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797423123.0,
-   "auto": true,
-   "head": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "White House",
-     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 16",
-   "ts": 1797422987.0,
-   "auto": true,
-   "head": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/meloni-face-to-face-trump-months-after-brutal-restraining-order-jab"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 16",
-   "ts": 1797422520.0,
-   "auto": true,
-   "head": "Judge OKs disputed $6.5M Phoenix Symphony donation after season reboot",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fresno Bee (via Google News)",
-     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSHVtX2pDU0pOdU9PaXJZWU1LRmJGdERHTUdaNm10M0ZUNjNtT2IwbHdfLXpfQXdvLXhzSk1rbE4zRmtEaGRqWUZtRTlweEpCSnFiUk9GbS1MMlEwUjlOZXk2LTIzQ3U4Um9FY2hqY2VnaHVxNmxnTlNpOVZmRnc?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797422509.0,
-   "auto": true,
-   "head": "WTI Oil ticks up amid lower US stocks but remains capped below $77.00",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "www.tmgm.com (via Google News)",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVJRNC1KV2tRWjJmVVUwM2dudkhja21QSXBzTVJHQkx3bDh4dVJpeXF1MVUxZ0xYUTFWSm5qQlRIY3U4WTU3ZlY2R1BnekxDc2xxTDNiU09GaEs5MDlYSjhvMF9YVjR5SnJZQTJfWjk3MHY1RDU5a3RscnFmSzlZM19rV0VzcGxMb1dSVndGZWNQSVo1REVGZ1lKdEcwRU9ILTByMXRwUE56aW04LWxIRVpQVk1HcGNVRDBQZlBjOXNBS0lJbEhSUFVjVDR5dw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797422400.0,
-   "auto": true,
-   "head": "Current price of oil as of December 16, 2026",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fortune (via Google News)",
-     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797421500.0,
-   "auto": true,
-   "head": "Holy See at UN: Human oversight must keep pace with AI development",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-see-at-un-human-oversight-must-keep-pace-with-ai.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797421020.0,
-   "auto": true,
-   "head": "Synod Study Group 7 calls for ongoing formation of Bishops",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-study-group-7-formation-bishops.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797420626.0,
-   "auto": true,
-   "head": "Israel PM vows crackdown after 'racist' anti-Arab riot",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-crackdown-after-racist-anti-arab-riot"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 16",
-   "ts": 1797420600.0,
-   "auto": true,
-   "head": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797418800.0,
-   "auto": true,
-   "head": "Brazil’s Bishop Rifan addresses legacy of traditionalists’ break from, and return to, Rome",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/world/americas/brazil-s-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 16",
-   "ts": 1797417991.0,
-   "auto": true,
-   "head": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797417896.0,
-   "auto": true,
-   "head": "Son of senior Hamas official killed in Israeli strike in central Gaza — Palestinian media",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmNpVWdhUUVnck9qNGJidHY3cEF5MEdKN2lUWnRHdmRWRXlGcmsxNnd3aWE5UlQtV1Q4cjViQlJnX1pPVHZJTElpTlJRQWJVYXB2MDhpc3VKV2pSMWRQTzhzWEpfWVRtODVjY3MyTk9XMzZlUjBjTUNIVmlTNzg2NTRNN2lydXRPY1M4ZV80X1c2YXE5RXVSQWJUa3V5aEJEcWJBWUQwY2FvYnVNWlJickZUTnV1b3VPOGpTSFRMUS1Ya2JjbERhSGFYenppQQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797416695.0,
-   "auto": true,
-   "head": "Supreme Court president meets with former justices Esther Hayut and Uzi Vogelman as possible candidates to lead Oct. 7 inquiry",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXFKbFdkNDVNRWZVWlhxZlpXV3JBUFZLQlhST0N6V05Jd2NIaWZ2Z3M3cUVQN2RWVzJWbWZFNHNNOG95QWZPLWgyZ3p0VTRhV2RPWE5PMjRRU1k1ZTk2WlZmTHJGZWo3RmZZaEpjS19YNzZzU05iS09TNjNIUjB1MGViUWg5ellQMHdzNXhvbTFvX0ZoV3ZNN1BTSVNfX1VLMG1UejFoQ2ozWGtLb3VySGczRWtuYTg2Q00xcFdMWERoOUg0UDBUOWlQeWZtMzNjZnRtT2VxNFFPOGFVUmc0c3QteEVSQVo2ZmJmVGNRQkJabWhreG5MTGNNUWxoYTcz?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797414960.0,
-   "auto": true,
-   "head": "Pope Leo XIV prays for victims of earthquake in China",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797413220.0,
-   "auto": true,
-   "head": "Pope at Audience: Common Easter date would be significant step towards unity",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 16",
-   "ts": 1797411600.0,
-   "auto": true,
-   "head": "How to pray the 300-year-old ‘Christmas novena’",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/world/us/how-to-pray-the-300-year-old-christmas-novena"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797410694.0,
-   "auto": true,
-   "head": "‘I am ashamed’: Lapid condemns anti-Arab riots, vows ‘pathetic criminals’ will be caught",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSUc4czM1M2gxS2t5Mk5Vb0tSeGFoRVlVRkNNVVhPNy0yZ2hyZS1EX1NGM0hnSV9LWmdudTZWMGhZc0tBNGlETTlabHdEbWxsbDY3MDNKQ25hTkZUZTNmTzZTLXUzUDJEcFRiUnBrOFJzaWZja2h2RVhiOWhUeVVadm1lcVV4SE9McU1DXzJwRU9LeFlXSVZ5Wld0R3ptREUzRXpjWGZVMGhGYkdmZUJUWXRBRXBmVGFtUDhNaVRnTk5ObUloS2pB?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 16",
-   "ts": 1797407094.0,
-   "auto": true,
-   "head": "Public Security Minister Golan to meet with police chief after racist violence at anti-government riot",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0p4MWZreTJpOGZpNjNvTVBSVXhYa0s5RFlTY0JRWlV6c0dvMUdqSXdMa0NhRXhGQTVJM0ZyNG5PTkYtZzBsTVJCcndNZEgxT2NDWThxbkhlVUFFMUlvVzBneHEwQjE2UzZGX0JkOVhncFNCWDlrUEh0M3FuX0tlRDJSTURaeEdRRDJpNW14QVptUUtuZWpVS2kyWWY4LUk0Y05rbTBwTHFMYS1LeFE0Q1F5dHhqMHlXWlppTmt0UHZ4dTY1SnhOalJPeExFOEVYT0VhQzBleHoyZ2lVYXUzZ1Z3?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
