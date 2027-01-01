@@ -1,6 +1,899 @@
 {
- "updated": "2026-12-31T18:37+00:00",
+ "updated": "2027-01-01T00:20+00:00",
  "stories": [
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798762815.0,
+   "auto": true,
+   "head": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant",
+   "time": "Dec. 31",
+   "ts": 1798761840.0,
+   "auto": true,
+   "head": "Bellingham church calls for release of pastor arrested by ICE",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KUOW (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRkk5Rl8zUm1FX0RJR0pSQlk4MmFUVjlRNDhxT185NWktNnZVUGZnMlBOeE1iZldXTHg2RFFpMVl6VUNtZzFfTUhsUHdSdW92LXhKbzhBLUhOZVNyM1JIdUNucG1ieGNGb081Skt0NzdOX3VJc2ZoYjAyWHUzUEhSTFRORXBFMk8wRlA1al9PX21ZS2tuNEFTYmRVaGl3c3hmNEhVc1E5Z1Y?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 31",
+   "ts": 1798761600.0,
+   "auto": true,
+   "head": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798761600.0,
+   "auto": true,
+   "head": "Libya’s Oil Revival Faces a Crisis of Confidence",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant",
+   "time": "Dec. 31",
+   "ts": 1798761600.0,
+   "auto": true,
+   "head": "Idaho pastor charged with poaching",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Spokesman-Review (via Google News)",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUJiN0hVaDhkMktxel9wOXpCNF9CV3RzZGNqbjhxY21EUHNmUkZJaWhrQ25nTlotU1hnX0VDYlU5aTJxWE5MUjEtbXpBWXNTT0FiQzBjUnlEQ09jaDFYZ2E0YTBDeGc1eUhkVHBhaDZQZ25ZWnFMcm5md1l5ZzRFWGJXRUtJZjVz?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798761549.0,
+   "auto": true,
+   "head": "Devin Booker’s hard foul on 76ers’ VJ Edgecombe upgraded to flagrant 2",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Sports (via Google News)",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkZWZTNuZzg1WHJsdjgyeHVWMjB5ekJsUjYtbmhHRTJHLWlSLWVSb0tqb0tudGwzeVhGQUNmSkJ4M2ZYYWZTU054TDBVUXNfRTZ5NmFMbElBRkpXVFJfakJxQ016amhwSzlnLWtkZ1ZQcHJsaloyS3oxa1ExNjN6VnZuSG1ZMXhoT0lod2xnT2pDcjRpaEd1ZV9ueGlvRjBYQ2wwSGc5b1N5ZEZZUmRuNw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798760825.0,
+   "auto": true,
+   "head": "Van Orden: Blue wave wouldn't have happened if people paid attention",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/house/6311109-derrick-van-orden-blue-wave-election-defends-trump/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798760220.0,
+   "auto": true,
+   "head": "2026 was Phoenix's hottest year on record",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxORnVTQWp2eGthdFI3QzhsRHRodDJOWldYYlBOdjQxckZfVThxc0xPQkJLUUtKNlRrREh2YjdqTkJIbFhvUVE5RFQ1MFc4VHlwVU1fNV9LWHc2QlRCU1FyXy1aQ3NEa0ZhRTc5aXpIX1ptQkNRX3Bid0E1RzVhM1RXMlZxcVh3ZGM?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798760205.0,
+   "auto": true,
+   "head": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798759975.0,
+   "auto": true,
+   "head": "Sierra Club sues over RFK Stadium green rules exemptions",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/6311025-sierra-club-dc-stadium-lawsuit/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798759779.0,
+   "auto": true,
+   "head": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798759748.0,
+   "auto": true,
+   "head": "This week on \"Sunday Morning\" (Jan. 3)",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798759595.0,
+   "auto": true,
+   "head": "Massive California storm heads toward Arizona",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qZmwtMEtwc01LaTNDNjZCcXhZSVhHSWwzTEU3UENLRVQ3WE9lZ3k1Z3RiMEttVkQ1TkYyRWZMYmJURDhXSWl2LVB1cmEza2hlWUVHSm5uOTM2cE1RS0FHWndILVBKUdIBa0FVX3lxTE8tempZVlI4b0N3R0hLOExyU2JiUXl3SHpoN3pMLVc1UEZJM1RJWFlyTDNENTA1Rm9GdlVWQVlCMXdRNXItODhHUVdCZXhGN3lJTWNiQVJTdzMydlNxUmN4VzUtcWktenZ5SWZr?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798759380.0,
+   "auto": true,
+   "head": "New Year's celebrations ring in 2027 around the world. See the photos.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798759255.0,
+   "auto": true,
+   "head": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798759080.0,
+   "auto": true,
+   "head": "Deadly house fire under investigation in Phoenix neighborhood",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMnhfWlJXZmk2Z0pBSGVvT1FpRWtHSHFxdUtWd0lEelBuczhUWWJhSm4ydFJkNVk5bVVfdVFWTmdBRDRoVzhZN1RTYTdiNDA2RlRLLWJfS2lFaVlVd1ZRRFA1MGZuajBuVVRJLVcyZUlWa0JVbGszUmU1OVZWdXdEQk1WYUVHUjVNejNNaGxXR2FzVFBLOGxLSDB4eVhWaG1FTDNOWnlVbTBVYWdKR3lxUTdpZE9kREFnQVVudnRwc0M5M01CcWd0TXZCMU16MkhKajlhdU8wSF9wTmw1amhraERDWQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798758996.0,
+   "auto": true,
+   "head": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR",
+     "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798758360.0,
+   "auto": true,
+   "head": "Sumo Championship League will kick off 2027 with wrestling at ASU's Mullet Arena",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2hsNzRDVVFIYkxuUzdCM1phNE5pd09WZUdxZHdvYnhuQmRhQnZMUlpmSkR0aG5kU2hMcnlJZi1xdWJrR09mQUctOFJZaWwwUGJZUzR1VDJqRjcyQndmZjZJV3B2WnhzR3NHZE11T29udUpibEFpOGRWQ1RpTWVSeHFLV3dTSXVSVHR6aG9uYlpzOHp2amVrUF9VMWVaRFhybGpZSkREMGNjd0owY2FDWlh6M0V3TW0yNGhBeA?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798758179.0,
+   "auto": true,
+   "head": "Cowboy Seafood brings spectacular surf and smoke to Midtown Phoenix",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "AZ Big Media (via Google News)",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzVrOF9HWEY5RTZrTU5ZdDFKUGstLV9DX3hSeUQzWXRFLWhEdF9IdXRQaEtUM0gwcDNrcGFodUhkekJkWXVYNzJRaGZhank1YndETGo3VXp6Nk5CaHQwVURYOGV4NHdyREFtQUFnQ0htaGJDNFN0eUc2cjVBMTRQdkhEVm1kbmxxTnNyQ2VFUURKLTZNcjQ1STBOQzh0VjBqM28w?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798758051.0,
+   "auto": true,
+   "head": "Washington, DC, murder rates fall 28%, and public safety deputy mayor credits federal surge",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/us/washington-dc-murder-rates-fall-28-public-safety-deputy-mayor-credits-federal-surge"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798758000.0,
+   "auto": true,
+   "head": "Chief justice urges mutual respect among branches heading into 2027",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798757887.0,
+   "auto": true,
+   "head": "Bacon: 'I think the president lives in a bubble'",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Dec. 31",
+   "ts": 1798757835.0,
+   "auto": true,
+   "head": "Walz trading in governor’s mansion for Harvard classroom",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798757575.0,
+   "auto": true,
+   "head": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR Politics",
+     "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798754424.0,
+   "auto": true,
+   "head": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798754400.0,
+   "auto": true,
+   "head": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798753678.0,
+   "auto": true,
+   "head": "Man indicted on attempted murder charge in stabbing of Phoenix Sky Train security guard",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KTAR News 92.3 FM (via Google News)",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zOWMySk83NHpKMTRjdnFKd3lIaEktUy0yRlA5UGVzNEJ5c0t0MHprb3V5NHlGME1JWFRER3ZjWXlRUVh2aDJuQ1g5TS1sYUpZbXR3aUxFWEY0SDBrSTBZUmJCdUhNWHBYNUNyX2UtZUc2LUNaRWhjM1R3QXZKZw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798753541.0,
+   "auto": true,
+   "head": "Patrick Chance Obituary | South Mountain Mortuary | Phoenix, AZ",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Tribute Archive (via Google News)",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aREtTVDMxM2tCRWNGQjdJMEd3eUdHUWhNRXdoV1EwZjBTcVVCOWNYRmV0WkduUzB5T1QyMWJnXzRsRmdpbmQySzktMEd4QXNUNElnSEtkaVRsaG5BTEoxMXJfUDhDRnMycU54ZjY0OVNHRm8?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798753298.0,
+   "auto": true,
+   "head": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798752993.0,
+   "auto": true,
+   "head": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798752600.0,
+   "auto": true,
+   "head": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798752600.0,
+   "auto": true,
+   "head": "NAU, UA investigate cybersecurity issues following Christmas Eve attacks",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlVxNUdmM0lFcTRrdmJQa2dSSXFjLWhhS0NfWGRHX1o3S3R1dnlWd0p5UDMzSlRLeUpVa3dlWE4xZVVpRmhfSy1xeVgtdUJGc21vSE1vc2xQaHZzTE5uRkxSVjQ1aUw2a1pydE11Ql9FQUQ0RE0xZ2ZKZ3FQYzdDWWpRTENpbjEzck9iY1FwbGgyX1lpMFlUUnpHLXA0eFMzdUEybmZ0MXhiRGtuaHJ0WlRoUQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798752490.0,
+   "auto": true,
+   "head": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798752349.0,
+   "auto": true,
+   "head": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798752151.0,
+   "auto": true,
+   "head": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798750149.0,
+   "auto": true,
+   "head": "These 5 states have declared emergencies over AI-driven cyberattacks",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798750080.0,
+   "auto": true,
+   "head": "APS opposes reopening rate case as residential customers face bill hike on Jan. 1",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Business Journals (via Google News)",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWjFMX29TTGZEeUVLUTUySS1LQTRCdGxRQzdWVWt3OFNtbUE4aENyNlJ5ZDVDZnkxcVRjWmo1Wmw5QW42WXNWR2FrME9naWJhSVhPMEJpajBCVHFXU1FCUVZmU1J6dlAxZkNRR3dlOVdpYUxvUWd0bHl6aFNPN1pLY010azZ4M0V0RFE3SVRJOGFBTFhSNTZnd1dabjQwUFhGd3c?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 31",
+   "ts": 1798749986.0,
+   "auto": true,
+   "head": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798749120.0,
+   "auto": true,
+   "head": "Phoenix man accused of stealing thousands in video game controllers from Target",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "AZ Family (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3pSZlMwZ1pZQmVSNzdjR29SbzhhbzE5SW9kd3RJREZKc2QwQ3lDTjJPa3poejZZWWNOVERIX1RLb3pxbDBGWWw4R3hGa041NURKZlppbkxxc0xtcmUtZXFqaEk0YkdhcjM3MXE2RHZTTXpuMUZnTk9WQTZZRnRudkdjNFhNUmpPLURsWXZOTFJ4Y2IwRFpOejRMYkFOODZxOC1IU0FQelE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Dec. 31",
+   "ts": 1798749040.0,
+   "auto": true,
+   "head": "Latest developments: World welcomes 2027",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/latest-developments-world-welcomes-2027"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798748185.0,
+   "auto": true,
+   "head": "Trump says he was briefed on Israeli intel that Cuban drones could target Mar-a-Lago",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUlBYQ3FaMTRGVUhiNUlRenNCYUE2eVR4UlNaRU8zeDdFY2FReTA4Y2NGS1FGNTB3ZDh0U2tIbjdwNzlYOWM4VXQ1d3VVd2hWeXl5MXc3QkpiQVE4MS1nVnJtTFZPLS0tVDIwNmFta3dMNDVZRUVXV0M4bGZZbjN3RDdWdml5bWswbFhrcE9id0hvR2oyeXZYY1Y4eFlBeXA2Wl9BamxicjlGakowemZTbTVGRENkVnNBTlRSWXBJUG1yRzlWSWVhWGpB?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798748034.0,
+   "auto": true,
+   "head": "Brent oil rose by 48.3% in 2026 — Anadolu Agency",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "UA.NEWS (via Google News)",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFpSSkpSblNfYU1hVlRSbmN6WHZFSVR2NzBKVlNRWEFYSGJKM1V6TW5taFVxa3dkUWFNYThvX3U5X2o2aERhblFSbE1fZHU3MWQtbmFZdDk3U181RGJLMlZkODZZVlNIb1RFUGdqdnRCUFJCY1ppV0tfMXlpOU1Sd0Y3OU1HZkJWc0dIbGZUSno?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798747282.0,
+   "auto": true,
+   "head": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Dec. 31",
+   "ts": 1798747231.0,
+   "auto": true,
+   "head": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "off",
+     "White House",
+     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Dec. 31",
+   "ts": 1798747200.0,
+   "auto": true,
+   "head": "Maricopa County Home & Garden Show returns to Phoenix for 35th year",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arizona Digital Free Press (via Google News)",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzVBY29hVmw2V1FLLXlBYnVsNV96ZUJaTnlVYTFGYlhmV1k2OFRPZk1wV0NGN0JnbmRTaVJhTEhmX1FnX18yRWowSl9ic19KaEx6RzltMm9aXzN2dUVpRGZOWHIzNVE5enhvZ2dPQTNseDNxUW5RT2FGR0ZtUU9BMnV3LUlPQjNvTXdFU0JxY1VWTnVOVUlzNmkzVVdxNmhXa28zZA?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798745171.0,
+   "auto": true,
+   "head": "27 years after Shepherdstown, Eisenkot returns to the Syrian question, this time as prime minister",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGdGNXRXTllhUmhTWWY4R1lveHczMFl6YTVXZXFNYUt3YXZhSGg4MVp4OHU3YkpKQl9Oa2ZtRlRBamhuQmhwcWJrWjVJcnNyYXIyaFVkRkRyTjVyYnVJVkMwYndwSDN6Z29GUmQ5R0xEUzVGNGRlbzBDSFpXc1Z6Vm1WZldVYm1McWh6c2tZcm9fM0pnczFubGxiY1o1b3hBZFU4X2cydzJJa1JyOEFpeXN1Sjcza21PbGU4QmZfYzJENldOMnfSAcsBQVVfeXFMTUhkZXpBMkEzMm12SGRsOHNaSXNiNTBqZE1HeFp0SEJWTmtVY0JscWVGRDRWbzN3N2o4cXMyUHRsZU5IVG92a2NwMXUzRlBMb2NEMmNYMWUxRnA3R0RvQ0t1bHpsMWhYeTAwZFJRMHFRZU53V0xIQ0xvQWpSZ0tIZWlMMUxGSXZOZlJUeEZMeTJFUmNyX05mVm9rNWR4V2xXOVdoSWEyYndWMWpGRzZrcDhxWTNxd1lXcXB1WnpKSUY5MHZTUGlTNHBDN2c?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798745101.0,
+   "auto": true,
+   "head": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
   {
    "sec": "az",
    "tag": "Arizona",
@@ -35,6 +928,25 @@
      "out",
      "CBS News",
      "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798741386.0,
+   "auto": true,
+   "head": "From Hormuz To COP31 & The Blue Tsunami To BAAJA: The Top Energy Stories of 2026",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Robert Bryce | Substack (via Google News)",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WQXlRWUpTdGJSbTNxbWswdHNOTjdFa3hzX0xIMEJBZ3MtY2VFVlcyTFh1ZEVXTUJvNW9hRXo1Y1dVT2xlMU5uMFdod1VJUEtyeThLYjFDU0x5RzZIOWhNUEZOSER6WV9hWkJxbHlBSno3MVhLN2l3?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -325,6 +1237,25 @@
    "note": "Automatic headline, not checked by a person."
   },
   {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798737705.0,
+   "auto": true,
+   "head": "Oil Prices Expected To Ease In 2027 As Global Supply Outpaces Demand",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Arise News (via Google News)",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQnhmbGw1QVU5TXZibE1NTGRLLVFXTWZpbzdqbDFEWlVwakVjVHFDbGlWNU5wbVpUV2FUNVhFT3NyUGY3dk5fSUNxMWlYVU1MVnphVDJfTXVkNUlsTWVOMkx4M0ZLNGhnVHpfWXdvY3dzZmFFZ09jc2ZtVFRWalFXbDBSN2pOQUtYMUZOc2xXWldJZWFt?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
    "sec": "usn",
    "tag": "U.S. News",
    "time": "Dec. 31",
@@ -480,6 +1411,25 @@
    "sec": "oil",
    "tag": "Oil & Business",
    "time": "Dec. 31",
+   "ts": 1798733673.0,
+   "auto": true,
+   "head": "Oil prices expected to fall in 2027 as supply grows: Reuters",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Crypto Briefing (via Google News)",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeF8xcGNmWEs2LUt3TnNCX0tOOHJ0Ukg2QXhCTE8tY2tkXzBtekNFMmFjZnAzM2oxT0xfOTZUUlFSNE0tQlFqUDd5ZlhFMm1nanVRNW5OME9Cbm9VWVE5c3VUQzhBeTVrbURrd2U0X3A3RWRGb3JxemFHOUc4eGJRWUNBWHVxZW1kNjIydHR3M1g?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
    "ts": 1798732800.0,
    "auto": true,
    "head": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
@@ -586,6 +1536,44 @@
      "out",
      "FOX 10 Phoenix (via Google News)",
      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zcXhENm5RbWlUWEk2MGd3WDNPQ0dOT2NoaWFtVkQxY0xjTW51eTl3RzRzcmp0dmZaQjJqelU3Yjh4M1ZhdU9ZSVJYWDdKLUNnem01RjVtZHBhYUFFQUNvTGdoNFlCZ9IBa0FVX3lxTE9QNHIxdzNqLXJzb0NXbWpORFJCMnA1eVlBSkNSVTl4TzVucy1hT2tmTnRhQWVLRHVBTXZRTWZsYUdUVVg2LVZnZW1GOS1iR05Fc2hQQVhGdi1iWDU2MjE0Q3NmU19rRVhVdWFr?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798730934.0,
+   "auto": true,
+   "head": "Oil Prices Seen Easing in 2027 as Supply Set to Grow",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Newsmax (via Google News)",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSU1hUWMyWi1XdC1XV0NBZlZCbGJKeXdreGh1N1BaY2VhXzdoZlREUWVoa0ozcVU4aUNBTXJPN2dKQ0ExM0NTb2pFLTFHNE5RTGx0WjRaSlFiX0tqNDhZUW01X1ZRUVVvY1FEOXJKN2tPaFUyTGNCdmhZU3dtaXl4MXFiOGRkSHAya3VvNlNwSHJtRk5TYkE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798729584.0,
+   "auto": true,
+   "head": "Saudi-led coalition says Houthis have begun laying naval mines in southern Red Sea",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeENRejVrT0ZGc0ljZzdrd1Z6dXNLQVBKY2dNRE5MbkxER0trTkIwMnp2SmxOTnlDYU5pWnVsNk16cENnM0FLRHJhYWRKMWtSdGJBY01tS3NjdlVzb3k2Z0l6cXFMaGh5R0tOR2lKazJlc01fRG1tdHBlUGZvR1FXd3N0Q3BxNnRBUmxoeHVnbFR4NkpveklEOGQzNkR0dmkxNGVNT0kyc3ZLNlo0WUVDYWtXcmJMNkZzVVlYalBqOHB6R0JBejcw?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -705,6 +1693,25 @@
    "note": "Automatic headline, not checked by a person."
   },
   {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798727215.0,
+   "auto": true,
+   "head": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "EnergyNow (via Google News)",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUllsLTBGcFVrOU5haVVGczRCSldJbTQ3UkRCRjBkQlNsVFEtdGFIdkE5dk1wQldUYU05ZjVLMHBCdjBEWmRYNnNhZ3ZjbC04ZElqTm83bjNBZllzTk5UWTAzNmxWVzFBR2VKTXpQYTl5Y2lIanhmNU5oM01MclFyVEdkX1U4Z0dTbFNuOU1jRDMxdkZaeXl0MUtNOWE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
    "sec": "pol",
    "tag": "U.S. Politics",
    "time": "Dec. 31",
@@ -719,6 +1726,25 @@
      "out",
      "The Hill",
      "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant",
+   "time": "Dec. 31",
+   "ts": 1798726264.0,
+   "auto": true,
+   "head": "Russell Brand, forgiveness and the Levite’s concubine",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Baptist News Global",
+     "https://baptistnews.com/article/russell-brand-forgiveness-and-the-levites-concubine/"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -795,6 +1821,25 @@
      "out",
      "Catholic News Agency",
      "https://www.ewtnnews.com/world/us/a-look-back-at-notable-catholics-who-passed-away-in-2026"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 31",
+   "ts": 1798725600.0,
+   "auto": true,
+   "head": "Current price of oil as of December 31, 2026",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fortune (via Google News)",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -1061,6 +2106,25 @@
      "out",
      "Al Jazeera",
      "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798719674.0,
+   "auto": true,
+   "head": "Senior Iranian official: We will inflict ‘painful’ blows across region if attacked",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTNwMHdjZzFiSTFaNEw4WlNjTGpiWW1WR014dFJSdUxUV05fMFR3R2kwOW1lanJ3a1ZHeTVtQmlZRjQ2NWpGSUo1cGQ2cG9leDlyRlJ1bThoc0NwRXlxSnRld2dBb1NQRXVmbTlxVkNnUzdUbGw2YVo1M0pkT2o1TUhkb2FybEJjZnJUci1tdV8wQk11SHJWYUF5aHIxaUhuakVrTXpIVDBPNHRDa2llaHdMNE16TDlMQ1MxQzlPbUd0Z3c?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -1693,6 +2757,25 @@
    "note": "Automatic headline, not checked by a person."
   },
   {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 31",
+   "ts": 1798705881.0,
+   "auto": true,
+   "head": "IDF readies for gradual UNIFIL withdrawal from south Lebanon as mandate expires",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTJQb2d4S3J4Q29rc1lVbUlnNUdmbXJ3dlNrNzNGOWNjdlVJbERWcFM0TGtMWGUtbXpHRmp6anFSZFpZTWs5ZzBjUEdrN2k5MFJEa2NrV29ERmthUU5HbDhmUWhxV2l6ZnZpTTVSUHR5S0VxMklhOUM5RnZxUTU1WVVUN0dyTDdzaDRpbnRjY0lCaFZRY3REc3BKcXFLSVcxRUduaHlKNVJ1TS13bUFiWVJhOV9NOGdYMmRDSE1PM2QzX2c?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
    "sec": "pol",
    "tag": "U.S. Politics",
    "time": "Dec. 31",
@@ -1821,6 +2904,25 @@
      "out",
      "www.tmgm.com (via Google News)",
      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmlNZE9LOXcxZXBmME5ZNTBGV0F6Q3dTaWNmbmM2cG5UM3ZnYVN3S1dFVHBscDctckNCRVBoay14Y2FFdHRCOHlGcVRab3RpVWZmem1qbjhIWGt3WEdfWEhUd0xHbDllVUtqOG5wbGlpMWgyX25xZExjUWVGZ2JWSGxHd3laNDdnN3BRSUI1NGR1aUdFWXVfbHFKZTJfanh2MWNMX3F1TDRZanV6SU9aajZCLUR4Nm83dWVteDNzcWx5OTQ0N3Y0bg?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Dec. 30",
+   "ts": 1798699001.0,
+   "auto": true,
+   "head": "WTI rises above $79.00 on fresh Houthi strikes in Saudi Arabia",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "www.tmgm.com (via Google News)",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmxBNF9HYzJ5V2NvZm5ZSUtCUk00Y2gzUmluMHBBUDltTUR5ODdha0RkeHpqVVQwVEZvUnVuZmJTWFEtUVg4ZmZoX1d2aEF3Mk5oM1Rfbms3N2dLaVZzMEVTSWEyOHNWWXdiS052eWFYT2J1VkJ1VkZBaExOaFZ4RmtndGc3WFlsd2hIejhNX3JaNlh2Tzg0ZWVmLW9KRjJWdVR0SnF2SS1VbWFZeEJzZXE5MTRpYUdleTVhUV93dElIdjZO?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -2130,6 +3232,25 @@
      "off",
      "White House",
      "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant",
+   "time": "Dec. 30",
+   "ts": 1798685558.0,
+   "auto": true,
+   "head": "Charges Dropped Against Heather Thompson Day and Seth Day The Days were arrested and charged in September with abuse of a minor.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "MinistryWatch",
+     "https://ministrywatch.com/charges-dropped-against-heather-thompson-day-and-seth-day/"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -2757,6 +3878,25 @@
      "out",
      "Al Jazeera",
      "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "prot",
+   "tag": "Protestant",
+   "time": "Dec. 30",
+   "ts": 1798672853.0,
+   "auto": true,
+   "head": "Former Louisiana youth pastor charged with sexually abusing teen two decades ago",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Roys Report (via Google News)",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0ZZZHFKejNBdFBYTFBUUW1lVDBySTFZd2RCZVZ1RDVYb2FHWTlCeWQ3MVpLcFdmWXczUXZxeklVRk9pa3RCMUNickxTMHNFOU5PY0tDTjNvMVZKdE00UmREdDBLci1Mc20xV19oV1RvVVpoSUpvX2JMWGhZUG5JeURHRG1CT0gtVmNJR1o3TnZHRkNXQ0hIcHEwcDdOdTE1cHF4d0hPMA?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -4600,6 +5740,25 @@
      "out",
      "The Times of Israel (via Google News)",
      "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2TkdxZ0hVR2FaUVNPb1prRE9WMTM2Y0ZrMWxXZU9XWlhkblY5MVJ3NjNhazUwcE4wSUgwajREZjZlWXB1Mk5saXRVVm90Ry1rVXd2cHBQbXhyd0x0SnpsUW9OSTZSY3JYQjRoNtIBckFVX3lxTFBsbkxaSXhhR2ZfcjkteVloWjk3aDE5ZVNBRmxjY2FEaTRZaENUd1FQc0lSeTFDdE40NVY3YmkyRFNON1dWQlQ5Q2NmaXRWdmVpMm1pREJ4ektFYlVNcFc4Tnl3aXVwUkhaMGtfMWRMQVZDZw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Dec. 30",
+   "ts": 1798641660.0,
+   "auto": true,
+   "head": "Greece bans ministers from testifying in Israeli-made spyware trial",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzFab1htT0VNZ2dOSTVBZFVpZmNuVm5JOVh4RU14Rk9Eazd4SFhibnZpYlVoQkxiOW1FM2NIR0diaWtaYmVvN0tHenUzeVNPdmlsNmVob2xtX2hQd0xhTXYzYVpzYWRKMDV3TE1LaldoRXlTVmFkM2NLZWpZTnI0bEI5ZDlaNFFHYi1KNUlhWnI1azFUY2FYOWZjQmxzLTTSAaQBQVVfeXFMUE43Z0dOMVNQb3F4LWhoQjktcnQ0NFBZd192NmdKbTM1WFVLTHJlQXNfMm1JYmpEV3hHOHk0M2lweTZONGVxd29jbnBQVFlLSmY3RHVGZ05WZUZxS3F6dTFOdGNnTzhQcFJmQTdseDJzWXpqYnV3RDBCT2dlR1VWQ1FDYjNjTFMyN0RuNE9BVFh3NXExZ0RJRVZWVHBKSHJ6Ym1YQW8?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -24135,975 +25294,6 @@
      "out",
      "azcentral.com and The Arizona Republic (via Google News)",
      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BSEFDWjEtOVE1MkVRZ0ozOTVUdUQ2Z3pVeE9oZ3NhM1NwMjlyLUdXa0xiRC1jczBQS0J6UWsyWmhZNWt4MGlxcVY1WTA4NGI4LUhNbUFSenozMFdV?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798157766.0,
-   "auto": true,
-   "head": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798157280.0,
-   "auto": true,
-   "head": "Freeze warning issued for Phoenix area Christmas morning",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "12News (via Google News)",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbDRVQ0ZSSktQR256YWZoWlJmaXFQUHQzR2ZGcXQxYWxSX3R3c3RMSlRzZmRPYXhTSFptNThJek8wc2ZDSlFMN0JKRHFnWkY4UWlrQlJEdTJsMEprUkNfOXVreFJkSGJuSTc4anA2TS16dlR4NTlwLUxISnlwenRPenVsY0ZRb1hocnZYa210cmFtWTZfMGs3N2NQYnlIaW9iT05Rb0ZBTVExb3ZicWprbDRuSXIyUW1kMG9HMVRfTHdmYlJZOUptLUc3SUc0dDBSSzBZUDhqMmdUSy04akd5bXBfUWNsT1R0VHZjNjBodE5GWlFrWlE?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798156800.0,
-   "auto": true,
-   "head": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 24",
-   "ts": 1798156127.0,
-   "auto": true,
-   "head": "Trump says oil prices are falling, expects further declines",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Crypto Briefing (via Google News)",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798155683.0,
-   "auto": true,
-   "head": "Trump says he'll sign chip export bill, but 'details' are up to him",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 24",
-   "ts": 1798155567.0,
-   "auto": true,
-   "head": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798155420.0,
-   "auto": true,
-   "head": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798155000.0,
-   "auto": true,
-   "head": "12/24: CBS Evening News",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/122426-cbs-evening-news/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 24",
-   "ts": 1798154481.0,
-   "auto": true,
-   "head": "Ex-Mossad chief Barnea gives inside story of exploding pagers operation: Hezbollah was ordering more pagers than we could produce",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMURra05WSk5PT05LM3ZnS2t3SFNtVXRhWU1Ib0U0TXo0LXBBLTU1NWRYR2dpT01acWsxcS15ai1Ga0p4ajlnQkJGcGVWQ1ZPeTlOMFFSX1VFTlR4dmlMR01URXlOWVlrakh6SGtpZE1JQ3FESlJKOGZpSkF5eFZteXJ5WF9ZZFdCUGFpTG1oeXh1V1hoTlR6R2hwWUhtaFVVSDljVzE0ZkpzRmU3TlM4?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798153980.0,
-   "auto": true,
-   "head": "From Turkey to the North Pole: How a bishop born in Turkey became a Christmas icon",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdkxVdmd5MHJnWnRLT3JMWWtnc3diQmZ6VXhqVjRxMDFhVjEyNlpHYkNJcmxVcVF2WUlCazQxV2hxQ1RlZTdrYUNSQ183a2lhc0ZYcFFJRkw3N0xNU2FEcFl3d2lJZVNsNHpPQlFEQVN1U2ZVMUFJRDM0d2lqOUFOVWdEdFNPVGl5Q1lPNGpGYlo5Ml9LTnk5a2laUVRzY3RlRE1ZYnozTkNhVWVyRmtPcFEzTEI0Z1FiUWN1VWVBNjdXRVVSVHNkaw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 24",
-   "ts": 1798152837.0,
-   "auto": true,
-   "head": "Extremist rabbis recorded planning to inflame country in order to topple government",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0ZnS0d5MElJa0poaDZEcF9tVXZmclptMTV1eUpvc21iOUlJZVZ5VzRteWlQQnNvRGhnZTBOMThiZ3dqQXRxbkozWmVmeHh4bUZFUjhRanpPUnJWODFBWHM4N2ZCZ0hNT29EbnJzNU1na0J4OXBiRGt0d250N1N6dzdDSVA4RHhHYVBPM2s5MXBVWnQxeXBXdHZMT2pLS2FSQkFkNXM1cXQ3cmlsdWRVNi1UTzTSAboBQVVfeXFMTmpoak5seDIzOS13YlFfbG4yWFpjSDVmVzFvVGxSVGhLVDEyQTlnMzRpZ1JYaUlCdjY3Rm8xUlU4Mi0wbC1ibDJtdFZzbG1weXZOenVnNnZFSUVnRXpzd0N0V2FnalZyenlUaEJXTEExS3hrSVhYQmdGZUtyNTYwX3ZqSllMMTNxeG1RUUFBbUpkcldFTkFVMVYzWTdfTjRJM2VpVTg2X3VtMnpVcl9BOVgzNXNVUVNLSDF3?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798149951.0,
-   "auto": true,
-   "head": "Investigation underway after man found dead in north Phoenix alley",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KTAR News 92.3 FM (via Google News)",
-     "https://news.google.com/rss/articles/CBMifEFVX3lxTE03Q1cwYXhqSUhrX3h3bExsX1h1SEtDNVZhSzhfWEdiZVdIdFlRTFlyRl8wa2VMVmhMUzVkSjBIemN0OXNGYUlsSkhadGdnWDdxUlNBSWsyOUZPQjEzNG1Lb0lqSnJoNlEzNm9RcXF1S1ZZTEloRzFxUmNHa1U?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798149803.0,
-   "auto": true,
-   "head": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/state-watch/6301818-newsom-appoints-mike-thompson/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798149731.0,
-   "auto": true,
-   "head": "Diesel prices dip below $5 for the first time since July",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798149677.0,
-   "auto": true,
-   "head": "Rove dismisses McEntee's TPUSA appearance, 2028 buzz as 'performance politics'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798149600.0,
-   "auto": true,
-   "head": "AP report: Arizona pays millions to private autism schools, with limited oversight",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUJ6M3RWbWNvSmFzQWM4d3h5SnZfZk9tZW9qNU5mbWluZjVrLXlPT21NX3NOWUE1aWxPQ0tWZk83b1pRVENSNjlCSng1QjNheC1NZFhfTUdnYmw4SFFHWFRUMTJtRzRuMUZKR2otQmVqUkR4MlB2OFRJTTRoUWpBeWhpcmZfSUtzMU5KdlZKMkI0Nm94NzBZaVBMRW5udDJodWl5R21sLWV0LXNMN3FheldGLVlCQjJKeWJUeFozUQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 24",
-   "ts": 1798149480.0,
-   "auto": true,
-   "head": "Pope: Christ’s birth answers the longing of men and women in every age and place",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "Vatican News",
-     "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 24",
-   "ts": 1798149180.0,
-   "auto": true,
-   "head": "Turkey starting transfer of Russian S-400s to Indonesia, paving way for purchase of US F-35s",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFl0REI2MXF3cDM3bWFtQzhxeUdTREtoZWk4c2szZ1FCX3ZLZksyX1dZbUk4TUNmZ0lUMWlESHpuWDZHVDhOYi16LURHUmlIOFNzVW5yOW1sRy0zOV9PUmkyajh6aFZnYWV3MlhsX1A2ZVNHV3h6bTlEYXdhYkMxN3VKZGFvcTRWcGZ2OGZVWWV6eVJlQUdfcGRHakNmclJrT25tWTBVR3BuTVBMRDhYcnA0ZkhteFMwZV9LdNIBwgFBVV95cUxNSWZEQ3Q5aUk0LWVMdmx5WVRxSHJ3bjNxb2VwVGhJYm1ONlpEemdDV2RzeVJFLWtoMG5QZjVJNHpZbThsUEtUd05WUEx2T21iREpya1NRaWthanlZM1lFMW1XWWNuYmFYd2ZqbC1BeVkyMzVmMjV2QlhnZDkzeUREd0lOSmVpTG83VWRxaklGZFRFd3ZfdjBMMnFtbWVkYjh6czM0aFNGSnF4YXAwck40bzJ6d2NSdE44LU81U2lPTDh0QQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798148700.0,
-   "auto": true,
-   "head": "Chestnuts and champagne: Jacques Pepin's Christmas traditions",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2JSLU1yZHpJSFZSUUc5b2lFdGlobmx6S29OM1JuUi1MMFp2UEc2eHVsVmZLZDg1RmNxcjlpd3gyeG5HMDQxUnVEWlQ0bF9WSzFMUmszQVRDMTFDTnFDUnI0d253RWsyejJxaUFMbDBtUDhJWktISU54NWJoTGc3SDVSSTMyWVV2b041RUR5MEszeEVqREZKNnBLOThwR3NOSkg0VWtsWGk4a28?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798148179.0,
-   "auto": true,
-   "head": "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798147840.0,
-   "auto": true,
-   "head": "Watch: Navy sailor surprises injured little brother in emotional Arizona Christmas homecoming",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "FOX 10 Phoenix (via Google News)",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUY0bGNtSWlTSld0VFYyMFpKTTF3UHNxUkMyS3hRendMZUJzdlBoM1ZDSkg4VTczVm4wSWM4dzY4X2tidW1HVm95S3RsUk9QcFZlQXVWcEFDQlpfbE9OcVlfY3lxQXVhN1BVZ1ktSnd6dWl0Ti1QSUp1N2dNckJaWmd0NS1peUVvZjFjLVc5Z1R4eHpTby03eVRPMUxJQWpiS1N0VmNDcmUxY19uN21KR1c0MHR2dE9hWjNNMnc4cWvSAcYBQVVfeXFMTkdOOEZKcWxCQ1FkV1ZoMXR1VnF4UFhDQU1xa3h4aG5ZVHpGbkc3cW1yNUU4bW5ma3BVTm9jQUd0Uld5NnNRaDlzN0h3eFVWNHdRZ2RFekdOdm1CWHR4MzdzM05lN0NGODFQY1FZbHlpSVo1clJkRE9iRlM1MXRyR3pmQ1J5VC1MOXJaSzRUSnRpRnY1TTJ6S3Y1V21fdzFpaVRweXBwTUVFazdmZWl0SXd6RUxYcXRyVllPSjBsVGk1dUpXNGR3?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798147620.0,
-   "auto": true,
-   "head": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXlIN1dMUy1fU053SU84UVdxSFVfcG1FMVlTNFk4N2ZmdTdhcFVnNHVRSzJJTFh2ZjQtemFsRzhZb2hFVnhwSzNyMExVMnNDUkczN0NuZHF2YTVxRU1CcENNRzJtRDhkaUxmcVZZcHpTOEZQcTZzb2h4WVpBYVVhd2FLVGM5Q0xkeHAxX01mZ2JQQllfSkh1RDBicW1MZVBVMWtIdjBoTzdtb0EyYzd4ZUtGdw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 24",
-   "ts": 1798147196.0,
-   "auto": true,
-   "head": "Iraq says tanker attacks have caused more than $700 million in damage",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Times of Israel (via Google News)",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaE1vQVhWc3RvdUlnUGdtY3lhR01TRURxbm9oZUpCT2hMb01KVUNhYnRiYWEtRjdMTmo2Qm1PSVFmVVdncVpCMjRUSU9KOURRRjU1YnloRVhTREJLZnZVUzgtazlGYjBDRWJqNkM3UDk0WlBLNEVNNWZGRWhxdmpkdE1yb3RjUFJlSUpOS0doclZtQUxqTVc1ZTJiOHk1WUR3cHlmQy1mWTVYRzVZZTNhQWRaMjE?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798147121.0,
-   "auto": true,
-   "head": "Kansas City mayor says he'll decide on Missouri statewide run in next few months",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798146692.0,
-   "auto": true,
-   "head": "McEntee says support from Fuentes is 'welcome'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798146042.0,
-   "auto": true,
-   "head": "Holiday lights shine across Arizona | Drone Zone",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "FOX 10 Phoenix (via Google News)",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYWlZvb09xOGJ1UGxGZ3B1RjdaYzhCaHJsNnEydy1YLWVuZnpZam4yV0laLXF3a3J5T2VBX3RrNXBxc2JpdTFZRFdDNDVnN09ZQlZPdXRnaUZGTXhaZFRIR3dadk1lUdIBa0FVX3lxTE5pQXpra3BNS1daX2tTdWV1dk0zcnh6djhmRk5sLUI5OTlYVzNhaDczdFFxOW1TLWdOcmM5UW9ZVlRmd1otNWVFTGJaVVNkOHVwdkd2cXJuQUhBYVlIRjNVa1VyV2ZfSUJxRG9V?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798145782.0,
-   "auto": true,
-   "head": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798145407.0,
-   "auto": true,
-   "head": "Homeowner shoots armed intruder dead at west Phoenix apartment",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KTAR News 92.3 FM (via Google News)",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUVaRnd0S05GbzlObnRiRnlXMERieVVwU1B5a3hGaF9KNXFCTjQxZ21Jc25DbFlRZnk2ckdqMHhOdVBJamw3aV94cU5oa2Z6ekNBRVZCV0I2YUFZaXNyaHAycS1kRXZTX09RNl9nZHZ2Ymwzd0ZPUGstTTJFcDJUNnVRTFZ5MDhpaWN2ZVJ5N1M5bU0?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798145393.0,
-   "auto": true,
-   "head": "News | Q-Lab Corp. offloads Phoenix-area acreage",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CoStar (via Google News)",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxONVZsSUhqZFhmbnJZd2pZZi1SSmR5QzN3alR1ZEFabTIxMzV0c1VwWmtoNDlhUWZwQXlNRDBsVUQ0OHdoLTBwQ0pJeWwwYWhyVzA3Zno2YjR5bUF2RVBDcHk4blhTazI1YnI1ZmhNeVExRWZMSzhOYkF4RlRHdncyWlcxOEVTdERnbFE?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798145187.0,
-   "auto": true,
-   "head": "Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/turkey-begin-transfer-russian-s-400s-indonesia-coming-hours-sources-say"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798145098.0,
-   "auto": true,
-   "head": "Arizona's 'Stand Your Ground' laws come in play after west Phoenix home invasion",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Yahoo (via Google News)",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDJ4V21pUUplQVROZXV3bC04a250ZGlrTnotYkdyOTc2NnFNdjNFT2JzQlA3Tm9zTHdDN3JHazFBN0E1QkFoUjJSX2wydUVGTmxVakV3b0VyWFhLX052VjJiTU5iREFnOF85RHZnOXViMVBGVkZPUjA2ZWVGdHJsYVFWN1dBWnM?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798145040.0,
-   "auto": true,
-   "head": "Arizona's 'Stand Your Ground' laws come in play after west Phoenix home invasion",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "12News (via Google News)",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYVJRWHZvOGpVRXJ4TDVWYlRXTWJjRWlfeERtbS00dlI2NWRUUE42Qy0wcTU3SDhFTEFkRkdyTEZ2cmxlc2xyZ0tnVThiRlFUa1dEbXBrR2pFTWgyaEVDODBFX25wYzNwcW1KNFhjWGNXSzRYRHNZQkFjbUVDOHNsX1dGT080czQwT3A1T3liNmM4RHRWNzdURmNCQ2hmVlVfaGtjUWQyd0p0a3NlWEMyM2c5cVBVeS1KN2gtamdEdXY5THROeDVuU1paLXBaUzdJcFFJMWtBUW9kbmZFZm9OTGJHUXdrdw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798144740.0,
-   "auto": true,
-   "head": "Start of Arizona Medicaid work requirements postponed until April",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "AZ Family (via Google News)",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1dqUk1wR2tYR2Z5YTdFSVlPb0pQMHhFWVBIWk93Z2psNWwwWDdiTXh6ZnpISWQtQ0FpQzNqQlRfZmFGWVJNRGVEMWVmUENremZGenJETDJjcUtabGIxeFVOUG1DbDd1NFRHc21DWFJOdW9EcjNxeThNNlBreGdTNEJNRVQ4Vk1VSDhlMllmbnN5RXRjdzdhT0ZMRHJ0b05B?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798144088.0,
-   "auto": true,
-   "head": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798144010.0,
-   "auto": true,
-   "head": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798143593.0,
-   "auto": true,
-   "head": "News | Phoenix-area industrial warehouse sells for $4.75 million",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CoStar (via Google News)",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ0NqMzFoWXNtazRBZVozRTFreURIVG1xUy0yYVFJN3cySWd2ZFg2bGowLW10SEZaMFlNSFJ0WFAtUXMwNE1ka19yUjk5YU0yLVZjUlJUZlRpeTN6dVZPT01vWkdueFp6NTVpZjR5MkMwYzhMaWVsX3NvWl8wa0IwMkNaaF9QTS1TRjFsb01xZ2Q2d3MxQjczblJCTTl3QQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798143126.0,
-   "auto": true,
-   "head": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798142820.0,
-   "auto": true,
-   "head": "Man arrested in 2025 house party shooting that killed Phoenix woman",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "AZ Family (via Google News)",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmk1Ukk0cVZhZGtBV0J3S1g5Z3FWa0lsS0lpel9OTGs4NTVsYlRNYm9CR0xRbzhDZ2xuY19WYmh2WTQzR1B5MDhORGkyUWdrckRqc3l0SkxqRnpqYlhRMnh3WTlZYkgtLUREbGVzV2N0SVUwV1hVUXhzcW9pbVlBMlZUUnR1UDJmVUhld1pwUlBsdklNVF9jcnczMGVvVzFFeWdr0gG3AUFVX3lxTE5fRFNnWGI5QzNaaUR5Qm0wM3YzMngzeGtpWFhjSGw1YkFQMDl5S0pNZTJ3dnBTMF8xWGNvOXVIT3ZnUmZsRVpiNmZpd09PbVB1elZ0XzBldE5sVmZZSmp5UGNfWWRkV0Y1a2xGQmZvaUtwOVdqR291YWw5eS1USXcwQUFCVDJPWUVsS1lxc1VxUmFmSS1IcGZMMGtZbjdzYlNpTjdFNnhrcHcyNXh6MEdlVnh2YkpwMA?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798142686.0,
-   "auto": true,
-   "head": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer's diagnosis",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 24",
-   "ts": 1798142400.0,
-   "auto": true,
-   "head": "Japan’s Nuclear Comeback Is Running Out of Time",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "OilPrice.com",
-     "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798141592.0,
-   "auto": true,
-   "head": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 24",
-   "ts": 1798141189.0,
-   "auto": true,
-   "head": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "NPR",
-     "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798140979.0,
-   "auto": true,
-   "head": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 24",
-   "ts": 1798140879.0,
-   "auto": true,
-   "head": "Presidential Message on Christmas",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "off",
-     "White House",
-     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798139100.0,
-   "auto": true,
-   "head": "Judge won't resolve dispute between Maricopa County recorder, supervisors before 2027",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "KJZZ (via Google News)",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEZOQTZOYTZHMEpnR2xUY0VaT3VTTFVzRmdqc1BHclBJeFZ1QzRxSHFQMEhJVktBN2dxc2tXc0U5bUZ1dnJnZnk4bUYtTUlYcTBMVHBCeDJTVm4ta1pZQUpkNFdhUW1fTl9uTGpzV0U2YjNJejZnaGl0TXpfZW5hNEhOaDdXdUt3UWdXZ1RvQThodmd0SW5lY21mTXdibXNMdnJNNG5uMUk3eWtVMHQzZ1k0bktPYjkzVEJ3ZkIwdExOQQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 24",
-   "ts": 1798138820.0,
-   "auto": true,
-   "head": "How an iconic White House Christmas tradition honors fallen troops",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 24",
-   "ts": 1798138676.0,
-   "auto": true,
-   "head": "Brighter Christmas festivities this year in Bethlehem",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 24",
-   "ts": 1798138676.0,
-   "auto": true,
-   "head": "Brighter Christmas festivities come to Bethlehem this year",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/world/middle-east/christmas-eve-festivities-underway-in-bethlehem"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798137989.0,
-   "auto": true,
-   "head": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al-Monitor",
-     "https://www.al-monitor.com/originals/2026/12/libyas-khalifa-haftar-formally-hands-command-son-consolidating-familys-grip-power"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 24",
-   "ts": 1798137899.0,
-   "auto": true,
-   "head": "Leonard J. Erie II Obituary (2026) - Phoenix, AZ - Hansen Mortuary Chapel - Phoenix",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Legacy | Obituary (via Google News)",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDZwUm1JMFpEZ1pHanE5MUxuOEVhSTRWZDZWLW1uYW05bUdyNjhoZ1QzN0F3Nkphc2x5QzVrek1GbExYOGRwakxmaVpVMU5rN3NjRkpYV1A2Z19VS1RVd1plU2NIRWo4b3ZXUUZCLTlGWElnS3hFUkJOV2pwZlZlUw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 24",
-   "ts": 1798137482.0,
-   "auto": true,
-   "head": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
