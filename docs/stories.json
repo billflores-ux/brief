@@ -1,6 +1,994 @@
 {
- "updated": "2027-01-01T22:41+00:00",
+ "updated": "2027-01-02T03:22+00:00",
  "stories": [
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798859280.0,
+   "auto": true,
+   "head": "Trump's Iran strikes set up showdown with incoming Democratic Congress",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798858682.0,
+   "auto": true,
+   "head": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/administration/6312448-vance-prays-us-troops-iran-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798858039.0,
+   "auto": true,
+   "head": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798857988.0,
+   "auto": true,
+   "head": "Israel says Iran assault will take time",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/israel-says-iran-assault-will-take-time"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798857488.0,
+   "auto": true,
+   "head": "I-17 southbound closed near Happy Valley Road after two-car crash",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGRRWnN5eE1ZbVlsaTdxeHNuS1J4V19qMlhWM0xUN1Vsc0FLcVRlbVJqNWhzQkoyNmh0WlBfT3pTRU82cjEtTGp0QUVHVmdqUDc3Zlp6bDJfSW5iSTJsQkZBRHkzcl9wQzBxdWlmajVKYXAtSXZXc19mUzhEZHdwMXUtS1Z2TUlsUldSLVEtRjJTbGNqU3NubVdweGVsR1p60gGmAUFVX3lxTE0yeVp4S0JKeFlJNDhpY09CN3B3Q0dOUFZMeFZCUnBvX2dEUFZPN2Jkby1ENS10T2dKeVhXVlRBUzRRT0NUWFJRU2NlUVZYYlEwdldLWWJoVFJZd0djcmRuLUV4YVFOaXpWSXBZZkdnY3ZzWTduZ0tzUFQ0TXZTOFZSc01fOFJzSFEtaEtETXZ4WUlQYzlrRS1UN2RKbEpmRFZwUjF3cUE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798857421.0,
+   "auto": true,
+   "head": "Greene rips renewed Iran strikes: ‘I’m afraid this is going to really escalate’",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/house/6312421-greene-criticizes-trump-iran-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798857240.0,
+   "auto": true,
+   "head": "Southbound lanes of I-17 blocked near Happy Valley Road due to crash",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUmlyMlhFU3lFbEUzdTRyVG9BZFdyT3lYeGF6ZWkwR1ByQ2VITVcxTUVXVDFZbUt6aTQ2ME9uVE5oQWh3WW43VlM4UlpBYzNiVXY1RFhzOUVsWnpJRktFN1VqRWNINTh4cUJDczJHRUczZG1kOTZpa0taTjRkaWNfZDVLUVQ1a2FBTEY1dkRNZi1IMzQ2ZXRWa0V5WXpjalpEVmNtVm1KME8xSnJxQW5HZWRCUlhhMlRCSDdyeVVRYWtvZXREU0E5QjdOeXJmczNuRVY2STV3YXhhX1U2RmIybmNQVHAtMDExRklUR2ZheVQ3bDFaaXlObQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798857037.0,
+   "auto": true,
+   "head": "Trump's renewed Iran attack sets up clash with Democratic Congress",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/trumps-renewed-iran-attack-sets-clash-democratic-congress"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798857037.0,
+   "auto": true,
+   "head": "Iran missile fire forces Tel Aviv residents underground",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/iran-missile-fire-forces-tel-aviv-residents-underground"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798856330.0,
+   "auto": true,
+   "head": "GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Jan. 1",
+   "ts": 1798855268.0,
+   "auto": true,
+   "head": "Gasoline and diesel prices today, January 2nd: World oil prices forecast to fall.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Vietnam.vn (via Google News)",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFQwX1R0XzdlRTZqZ2tMTFp4T2kwRGQzVlpfNUVmd0hkMlR2bTZ4LVBnOE9uRXdiYlo0bFdnNVhiWjc4a0VKRWRLMFV2V05CakhaeVM4YmItdjhSR1hGa2txYmNvVV9RQ3gwQmpGRHNWY0lHN3RycDVGeURvblB6VlBwUThyQQ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798854781.0,
+   "auto": true,
+   "head": "Republican lawmakers line up behind Trump's action against Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798854720.0,
+   "auto": true,
+   "head": "8 injured after truck explodes in New York City",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/video/8-injured-after-truck-explodes-in-new-york-city/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798854395.0,
+   "auto": true,
+   "head": "Possible drive-by shooting on New Year’s Day leaves minor injured in Phoenix",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KTAR News 92.3 FM (via Google News)",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREg1em9fRzJsdXVVUEc5ZHR2MDlETnJxbFdrWVBWV1pqdFNxX24xbVdiUHc4MnFmNVNqZlo4U1VqaTlqRWRmS3IzUnludFBteXJFMHh4REY4ZFZqR3ZGc2JtbmVwUkxyRHpzSGNfX2tXcUxDTllBdUttY2M5a1d0ZnNoUWMyWTBobEdjS0I2OU9USVIyTDln?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798854389.0,
+   "auto": true,
+   "head": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/least-five-killed-strikes-iraqs-popular-mobilisation-forces"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798854389.0,
+   "auto": true,
+   "head": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798853973.0,
+   "auto": true,
+   "head": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/video/storms-continue-to-hammer-california-on-new-years-day-amid-life-threatening-rainfall/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798853927.0,
+   "auto": true,
+   "head": "Fiery two-car crash on I-10 in Chandler hurts 4 people",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXo4bVMzTDMxQ29UOUJWdmZNSDdoTzZxSnllTWlZTGNyWS1YTGxBZ2F3Mi1jbmtXVFdtVVliMUxPVlhibWNlYWI5d0cyVDJsc0prTWNYaVduMkxwd29kakFTY0tJajJYTS1uUU5qX3p0bW1ibUFYZW95Y2k1VE1vNVhkemF2OWVoY2fSAY8BQVVfeXFMUHRKRzlubmFmRmlyTnVTdUFJaFYyTFBxZjhhWnRid25DRlZ3c0VkVTI0Sl81MWxpODY1em91QlZDbGlvMzhacHBDUS12ZzI5VmRFcXlRU19CM0NCUWtfOU5kOXZpTm96em9ibkNNUy1lbTUwQnhReENJRkJSZmtZMTVZbjFpM1ZfQ0hBbjNKOEk?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798853423.0,
+   "auto": true,
+   "head": "US, Israel launch heavy bombardment of Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/us-israel-launch-heavy-bombardment-iran"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798853416.0,
+   "auto": true,
+   "head": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798853348.0,
+   "auto": true,
+   "head": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Jan. 1",
+   "ts": 1798853192.0,
+   "auto": true,
+   "head": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798853125.0,
+   "auto": true,
+   "head": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798852620.0,
+   "auto": true,
+   "head": "The 2027 Fiesta Bowl Parade is set to roll through Central Phoenix, rain or shine. What to know about the route and more.",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRC1uVXF6NVF6c0wybkdCRWFtOXpsZ1dIdnRTTzBYb0x6bk83Y0ZDTmxySkxvTmRKQjhWX2tWb0gyNHBjbEZ5MVh6S053WmhKWk1ieVV2cFRZY0RaTlJRSVd2MnRXOUgzNVFPNmdRNk4yRC03V3ltTnVZSnNGNlE4eGR2aFVZME1Uc1RlMVJsNkZvbHFjeHVZUlVuYmFrYkdjdWhBbVVORDZOb2NxUDc0RmtKS3pLcXgwLWFNNVl4ZjBxeWN3S2NMV0pJNEVWd2VGUnBDYUNsM2VFemQ5WFBKd2t3bnVaanZMVi1IYW9ZMU1vNGF6dUtXTFF5SDdBcUF2YmZPN3VJZ0pXWlN2bGd4YmFjVzVMV21MWTRVUjdlWkstSEo2d01aVVZn?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798852380.0,
+   "auto": true,
+   "head": "The U.S. and Israel renew strikes on Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjM1ajRuLWxYY0JSZ3FmTy15S1JRcW5MTUozSUpTNmROMHU5TEZoTVhJdjNCUlRkS1V3T0Y4MFNlT1pNSTRGdlhLVVBqVHBURHFueGRaUV85QTI1YS04UlgyMHJiUFVFYm5fY1llUE1vWVlGX1RyRWRWRDY5VHJJSERXYkM2VktLLVBpUENpSFdqZw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798851240.0,
+   "auto": true,
+   "head": "Car catches fire after crash on I-10 near Ray Road",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQU9CWkNEOGNoMEJkQXREMDBRZjRmemNid25ReWEwWk9xd0hUeUZDZHZib3pDVTBLRkNBUmh0Y2F2d0M0RmMxb1FkVlRfNmFvdG9HUmtVZU5aeUtIdFJfOHpZZjlUb2ZsWnl0cVdMXzNmOGxORGJQQUdRY3Z4MlBwRmZqa0NzWTJHVlcwUHhnbGl3ZXNHVnczQXMxT0VBMF9pZThKUWhTUEcyME1aT2NhdFNQZ3ZpVHJHYzRwQUVGdFhnb3VsSDFpYlRUekZWdU9Da3FRQUxxb2lkT3Byd1lzanRvRkUtcks3YzVKdw?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798851229.0,
+   "auto": true,
+   "head": "MOST ACCURATE FORECAST: Powerful winter storm coming to Arizona tonight!",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "ABC15 Arizona (via Google News)",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3pnd3U5M05fMk9HVUJGNUM3R040cGhzUGlUZXRNZnVySWV3MFdMcndDUkFYX2E3UktfbkhuLXNqV0JfbzFRbDBHOEtocFYyMHhWUV93UFA2VFVDaUdwT0xSb3FPY0dkaDJrUC1wNmNkZG1teEd2dlljcnhJWU5kMzFlV0U3ekJxc3VJTVM0S2RFZ0RRLVNPemhxd0RzcmFiRkE?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798850478.0,
+   "auto": true,
+   "head": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798850199.0,
+   "auto": true,
+   "head": "Some 30 ballistic missiles fired by Iran at Israel so far",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLW02VGtLUjJNVjVpXzNzUEtOMnBHdHYyQlZtRWFfZ2gwZkdEMURCemRuVElxU0dob0RDMy03UmctazdaTk1NZDFlU29UcWJpblBJa1k5Sml5eUlfYVd5Z3VMSjFJVEtQNWw0RnN1NFFJOGhwc0VEcTlVQnc1RDNlMkpJaUlWczltejJKekZpX2F2WEhVc0ZqaWVpYUZmOVBXVDk1bER3?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798850108.0,
+   "auto": true,
+   "head": "Winter weather arrives in Arizona overnight",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "FOX 10 Phoenix (via Google News)",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3YjhhMVpKZjZkZ0ZfSkN3bjlrbVRLMVM2OGU4MTkzN2tzUnU2VXQwSktKbEplT1hKTU1mdGFIR08tVWNmNXZCVmI0eEhyQzBjbk13ZWxBVDdrWnFjRzVacEU5eS0wd9IBa0FVX3lxTE5wMW9iRkwtejA1a0xET2huTWR0eHcxbHZOWUhydjloUVpIT09TX3IyZFlxVFowb0F6TU9sN05sd0dWOG5WNXlnRmhYaUcwODBMZU93ZDY2SFlFYmdEYWwwbU1RS0RNSEpybTE4?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798849483.0,
+   "auto": true,
+   "head": "Explosions reported in Tel Aviv and Jerusalem",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Jan. 1",
+   "ts": 1798849388.0,
+   "auto": true,
+   "head": "Democrats furious, promise swift response after Trump renews Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Fox News",
+     "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798848999.0,
+   "auto": true,
+   "head": "Israeli military publishes footage of Air Force fighter jets taking off for tonight’s strikes in Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemMyUlU3eGV5T0pDeDJQWFR0UzZpOVdfMHEzMmJ2SmpESDNTREJYd1VqbVR5SVFuRmt5RDVqdjM4alJXZjhnTk5OaVdIeTVhanNMR0VETlZMRUpXUnZ3Y3YwMjhLQ2xad1ZLT3ZCSjRsdkdhYmtjbXdvS3Vwakw3dWpHR09PU3N6SFR3MExrTWFCQjRvNjRMYklSajNDd0w2S3FTZWZtSVFUSjhQQTRUV0VwWEpFb05qSFRKZ1QwZDc1NmtBQ0hJeGpOVHFaN1NvUDdPbGpEN1dzNmZyVlFB?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798848000.0,
+   "auto": true,
+   "head": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798847366.0,
+   "auto": true,
+   "head": "Native peoples were taken from New England to Bermuda. Now, they're finding their way back",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR",
+     "https://www.npr.org/2027/01/01/nx-s1-6088181/native-peoples-were-taken-from-new-england-to-bermuda-now-theyre-finding-their-way-back"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798847280.0,
+   "auto": true,
+   "head": "The U.S. and Israel have launched new strikes against Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "KJZZ (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEkwMUNzNjYxYmtUeE5RWHdnRW94MFM5NkVNUHdHeGtrelZUaHRwYy1xWUxSa192NmlhVVRzY3loenBmbHZuZW5rYU9mVzdCdjFVbDdxcUJZbTJkVGQxUmp0eDkxTUt3TlUzWDVmVGVWc0VTSWVpX1Rfdkg3NlZJU05nbWluVHBlWDRodTRNYWpzYnFIRlhfaC16Q1dFck1BcjFqeXB4cGo?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798847191.0,
+   "auto": true,
+   "head": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798847191.0,
+   "auto": true,
+   "head": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798847191.0,
+   "auto": true,
+   "head": "Trump says US struck Iran in missile, aerial and drone attack",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/trump-says-us-struck-iran-missile-aerial-and-drone-attack"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798847040.0,
+   "auto": true,
+   "head": "Phoenix Police have dedicated patrols for fireworks calls, but not many citations",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa3hlSEJ2dHZ2dHoyMlhTY3psUlNGdldJZG1fWmVNRVhPZi02elV3QW55RUQ4a1NQZWpnMzBoVnJEVkc4b1h1eUszUDkzbGVMejdRVUJKdVkyTWxscDNLVjU4UUhYWHUxX0l2XzZxZS1sVHVOZXdjcHNJMmtYaG9lS0MwWWgwX0tBamx0TDl1RGFkOEFGNTlkQVpZeG1VODJqc1Y4RUdIelBOWEtSejdZX0FycXRJSzgwdk5tOElyMHlUZXpvNnFNWGx2NlFsRlFPMlg1MzlzWGV3NGVUWGVsZzR1TGpBSTg0YVY5cVgtRjl2Y0tWVUNaWg?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798846960.0,
+   "auto": true,
+   "head": "Trump says US and Israel have resumed strikes on Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798846299.0,
+   "auto": true,
+   "head": "IDF confirms joint campaign with US against Iran, says opening strikes targeted military commanders and missile sites",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcVNYOGhVaUhadlo5b0xGdnR1ZVlRaHhEYVpoblRJMlVUWndWMy1qQkZ5YkstcEtpUEozZU11UHpNRGYyMVJReVF1a2hjYTQxZkdWajE0MnB2aGE4VG90X3VsR0FsSG4tTld3SnNkRVZvNU41WUxLcmdXWWNTZjhlN0pIdG13SGNVbml1THRCRmNPV0YydTduZV9KelBSLWkwcmtjLVBtV1pKM1JvT2VTRjROckM4SG5EY2VGRUtGUTg5TmIxUDVWZTBmXzV5NVFGZm82Z1ZPNVZ4bU0xSTRmb3JhNlUwbkNOQmdpUV9PZTZ5YUVY?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798846200.0,
+   "auto": true,
+   "head": "1/1: CBS Evening News",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "CBS News",
+     "https://www.cbsnews.com/video/010127-cbs-evening-news/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "usn",
+   "tag": "U.S. News",
+   "time": "Jan. 1",
+   "ts": 1798846130.0,
+   "auto": true,
+   "head": "Five Democratic governors call for checks on AI development in op-ed",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Hill",
+     "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798845999.0,
+   "auto": true,
+   "head": "IDF says it identified ballistic missile launch from Iran; sirens expected in central Israel",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnMtbFRhb0JEV1JwS0NYcW9qMnFRSHl2d3ZlSHNpQkx1Z2oySk8ybjdzMWFqNUFZOW9zUklxTlRFR1Zhd2NSZ2FxeUtPMkE3TkJxM1laX0cxeHhsamZiN2NpQXJ6MVVESHZRdm1zNVBrV2lfRTZJcHZqcWZ4NGV5akpabW9aZTJObTJGbWQ5LXVYZ3BESEExbHc5Mm5XY3pubnQwTGQxbjdLa05IYWpHcmRjY3ZRY1ZPUThTQ2ZRbkJjLTdEWXE3eEFlckFYbDFxTjFj?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798845399.0,
+   "auto": true,
+   "head": "Israel and US reportedly conducting joint strikes against multiple targets in Iran",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBkN09IVnJZSFhqbGZGajEwYzItUU5OSU9tSG1vNmIxLVBYSkp0VjBFT25hOHJQd0R1dGtpbEFUZ0V0Ukc0ZndhOV92VTBQV2FuS0t3cFhsZUxfajdmU25SZDJSTUVxMVRnMF9GQmdfcWNFRkhTdHllY3AzRTVvZnFYMWJQX29xTGZKdy1GNGFfaFBiUnRTckpEckhPS2pjaHY1Y0VLRm41STl5N0lENTNwRHM4eXJhQkoyOTdUU2d5MHJPVUxZ?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798845296.0,
+   "auto": true,
+   "head": "Iran fires missiles after new joint US-Israeli attack",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "az",
+   "tag": "Arizona",
+   "time": "Jan. 1",
+   "ts": 1798844460.0,
+   "auto": true,
+   "head": "Man killed in early morning shooting on New Year's Day",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "12News (via Google News)",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPREdIMkNEa25FMXNYWXUtRFZUMnhLT1d4XzJzZ1NYWjYtY0cwZXFMRDFpQVRKa2g3Q3BxLXJaQ0psWVR4dUZJd1VaOFdYWURNSkFEb0RvczdwdDM5Qll3OUI1cmNTMlVUVE10Rm0xQWNOa1BfZ25IZnpUYWRNdVJTUjNpMThNaUE1blp1Y3N0dnBpdG5VTmZGTW5RWEJPdFAxSVVtNEE2RUl6b3VYaDhZVTdfZ0k4MDZHZ0cxLWdmOUNrX1pQdk8wS3lwRzByMy0wYWJQNUZpd1J1MXBlV3M1V1BoaU1TTWYxaVJB?oc=5"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "oil",
+   "tag": "Oil & Business",
+   "time": "Jan. 1",
+   "ts": 1798844400.0,
+   "auto": true,
+   "head": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "OilPrice.com",
+     "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798844246.0,
+   "auto": true,
+   "head": "US, Israel launch new strikes against Iran, explosions heard nationwide",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "mid",
+   "tag": "Middle East",
+   "time": "Jan. 1",
+   "ts": 1798843588.0,
+   "auto": true,
+   "head": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "Al-Monitor",
+     "https://www.al-monitor.com/originals/2027/01/burnham-holds-iran-meeting-uk-government-evacuates-diplomats-bloomberg-news"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "pol",
+   "tag": "U.S. Politics",
+   "time": "Jan. 1",
+   "ts": 1798843376.0,
+   "auto": true,
+   "head": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "NPR Politics",
+     "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
   {
    "sec": "mid",
    "tag": "Middle East",
@@ -92,6 +1080,25 @@
      "out",
      "Fox News",
      "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message"
+    ]
+   ],
+   "note": "Automatic headline, not checked by a person."
+  },
+  {
+   "sec": "isr",
+   "tag": "Israel",
+   "time": "Jan. 1",
+   "ts": 1798839300.0,
+   "auto": true,
+   "head": "Israel on ‘maximal alert,’ with Trump poised to greenlight new Iran strikes",
+   "body": [
+    "Headline only. Open the link for the full story."
+   ],
+   "chips": [
+    [
+     "out",
+     "The Times of Israel (via Google News)",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGZUY0dVcVY1ZXZjLVF5dVV6VV9Yb0xFaGRoT3ZwaFZ5cExzamVVNjhxNExVQU1WQXMwY1BHeTJzcFlWQ0FfaFh4RjVzUVcyTHpXZUswQi0zZ0FUXzJNNjZjalJEdDJMNlBkYTBXUnBNSW4yOUNsM3pOamtHVWQ3QUs4aEhXbkpzd3Z5VnczbGJZaFd4c2RPT1czV1hzSjdhaXJvaV80N1hfUdIBrwFBVV95cUxOc1AzczhnU2w0OFUyeGpGMGVabDJOcDZmRU5rcW5hb2pkNVh0OVJvTUVHd1F4QlR3TmRxTHlGNTV2TFVXQ0FsY1VHcjg1ZGQya254SXB1NktITHFkTWZQOC12RUFXOEtVR2daZU9EcmYyRU1wNnlVSjFaLU5ad0U5bjlES1UwT3AyckFMSzhrMG96ZWI0M0paSUR6eEFYUHYxXzB1XzZyUi1weExxRUNZ?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
@@ -24966,557 +25973,6 @@
      "out",
      "Al Jazeera",
      "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798253956.0,
-   "auto": true,
-   "head": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 25",
-   "ts": 1798252938.0,
-   "auto": true,
-   "head": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798251064.0,
-   "auto": true,
-   "head": "Phoenix Police Investigate Death of Man Found in North Phoenix Alley",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Arizona Daily Independent (via Google News)",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbWJVRU83bVNXM0wwYVY5VmJyaGRQTzRoeEJZeXVtQ3VVLVBockR1MER2M2dQQkh4OWlKZXEyc2VIMWI1VVo0T0p6TVkyZDBKdmJ6VzNwbHhzOHlHUkRjcVFpdW5FUDY0a18xaHNHVFM2RDUyaHY5Y1BBdU1jUkFFUXFpWGVvZnFmckVkMnNwbDhETG1xMEhxckNTaXdCWFR4VnBSS3dlako1VWNxVWxlMTg1aHlnYkU?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798249822.0,
-   "auto": true,
-   "head": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "isr",
-   "tag": "Israel",
-   "time": "Dec. 25",
-   "ts": 1798247312.0,
-   "auto": true,
-   "head": "Israeli military officer tells class to shoot four-year-old children",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 25",
-   "ts": 1798246863.0,
-   "auto": true,
-   "head": "Iranians mark Christmas amid war and economic hardship",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798246316.0,
-   "auto": true,
-   "head": "Arizona forecast: 70s ahead before New Year's Eve",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "FOX 10 Phoenix (via Google News)",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RNENTOUVXdE5mTEZoQXJDNVVSQ0s1SDczZFpPdHhRUV9TVHBjRm5XUHNLZjF6OFh1NGplMV8ybkpCY29TWE90dTlxM2VucVlzRVluNTkxRDBVZUpscE1jNm8yZWo5d9IBa0FVX3lxTE9pZ3VqYWIwZF9OamEtZGdsX1YxWUlaN0Z3Y0JxUzRqemt1bmxjSG14U3JkeE5aNjJheV81VnFrWXo0eGdSV3JjM0E2XzV0SnVIWndDTm91OXBkRUlIZm9TazBYalhGZHVMS2M0?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798246266.0,
-   "auto": true,
-   "head": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245974.0,
-   "auto": true,
-   "head": "Holiday spending puts focus on all-time high U.S. credit card balances",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245769.0,
-   "auto": true,
-   "head": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245651.0,
-   "auto": true,
-   "head": "Trump marks Christmas with holiday greetings and political grievances",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245480.0,
-   "auto": true,
-   "head": "Cross-country storm clears out, but Great Lakes and West Coast see new weather woes",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/cross-country-storm-clears-out-but-great-lakes-and-west-coast-see-new-weather-woes/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245446.0,
-   "auto": true,
-   "head": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fox News",
-     "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798245253.0,
-   "auto": true,
-   "head": "How the world celebrated Christmas 2026",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/how-the-world-celebrated-christmas-2026/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798245060.0,
-   "auto": true,
-   "head": "Mild temperatures to follow frigid Christmas in metro Phoenix",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Fresno Bee (via Google News)",
-     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtbW12czU2SmpJOEttWDBMcEJxcWNZcEdDS3dpVWc1TGtuWnl5VkoxOXlmdTlqVU94RlJ4TGV5RVJmSm53M25ycW1hVV83THIzT1hTbHRWa0hUbzR4eWVPTnVBSlptNEdSRS0yNUVzUDkwajhITFVLMWNCb2VDWnc?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 25",
-   "ts": 1798244929.0,
-   "auto": true,
-   "head": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798244040.0,
-   "auto": true,
-   "head": "Police arrest Phoenix woman they say kicked a Chihuahua into a door",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Merced Sun-Star (via Google News)",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE5HZzlzOGFCek9BelZESmtlc0tTcS10ZmdRTHBIRUtqNy03LS00T0ZsRU5JcWw3LXFUS3loY0FBd1NjWHpwZk5IQWhscm5qcHVRZ2lSeGxJelQ1LUZvamZfNEpESU8yUDJVRWNicWlXVG40UnQzR0laT3lCSWhGUk11ZHQ?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798243925.0,
-   "auto": true,
-   "head": "Decades-long Christmas tradition in Phoenix",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "FOX 10 Phoenix (via Google News)",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nMzctYmplaHMxR0hHWjB4S2F4ZXhwSE9tMzVhSUloRWMwYW5YdjVoakdkdV8wVVlEYVhVTzNET1dXMFR6WnRrRWdCNmd4YWtJMzh2djROSnhFVmJmdkM5dzRJc1ZSUdIBa0FVX3lxTE9XaklQVlBIQTE0SW1CZm5aYkt3cl9zX3p0aEpRVG55dkNOYzU4TEtsUDJFYWxNQ3VfdHNGeGNaNGRPRmRZLW9mU0V0aXN3NFpVQXU3YWlLa1J5ZkVzQ2JPTHluN2tsOUk1Rktn?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "mid",
-   "tag": "Middle East",
-   "time": "Dec. 25",
-   "ts": 1798243200.0,
-   "auto": true,
-   "head": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "oil",
-   "tag": "Oil & Business",
-   "time": "Dec. 25",
-   "ts": 1798243053.0,
-   "auto": true,
-   "head": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "NewsBreak: Local News & Alerts (via Google News)",
-     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JWVFPX0NWOEVsVE9oemE2LXJXTTNFX2JoRGVadHlEZ0JoMWxkd1JtSUVvUk5fc2NXZllCZGlCeGFmTmI0Uk5rWXAtbXBlZS1mUEJNeE9EazJLOWxiQkc4bW1EcGR2N1Rwa1czdmNjcWg?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "vat",
-   "tag": "Vatican",
-   "time": "Dec. 25",
-   "ts": 1798242992.0,
-   "auto": true,
-   "head": "‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "Catholic News Agency",
-     "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798241940.0,
-   "auto": true,
-   "head": "Phoenix sees coldest Christmas morning since 2004",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "AZ Family (via Google News)",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa19Ta2pzeVJWVHpsTHRpbmdVNjRHNDYxd1VYY3l1U1V3VFhXT0tEWTgxNFZuT3BaN0tpdExSa1RlMFUtOHdvS0J0LVZYUk4yemRoM2xsUnk5SVd6dmF2U1k2QU5kd0hRM1BTTnZfYXFFSFNZenRUZ3d1NjRCQWR1NlVBaVREWTh1UHA4Z2ZWcw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798241400.0,
-   "auto": true,
-   "head": "12/25: CBS Evening News",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/video/122526-cbs-evening-news/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798241372.0,
-   "auto": true,
-   "head": "MOST ACCURATE FORECAST: Warming up this holiday weekend!",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "ABC15 Arizona (via Google News)",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDNuX0RLQ1VrTjJWLW9tZk4ySVk3S3B3QUJQZXZ5TndJNk15RHc5bkNJM0tDOHdDX0ZQSUc1VzJfUWQ2UUpDUzFJMnFQVTdLWU05ZzhIWWQzd2g3Zk0tQ0NvNUtHdTRNRHQ2enVZeGhpSHgxMlNZUzNDQnp1N1hUYksxUkpsUXdWcTJWZA?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798240835.0,
-   "auto": true,
-   "head": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "pol",
-   "tag": "U.S. Politics",
-   "time": "Dec. 25",
-   "ts": 1798240629.0,
-   "auto": true,
-   "head": "Trinidad and Tobago recalls its diplomats from Cuba",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "CBS News",
-     "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798240449.0,
-   "auto": true,
-   "head": "Decadence Arizona 2026 Set Time And Essential Info",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "EDM Identity (via Google News)",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1Z2bnM5bGZxZVdvbXVZVGk4OFJBMXJBRjRSdUM3Nkp2T0ZvRmRQTzZ5a0hlR2VrQTJlQ1F3bEVSNTROb3g5ZTd5U1N6Zk1rMmMzb3htNjhtM3Fmek9yVkF3UEFjQzI3clVrNTUtWVlncDZOYkNrWktxUGtfM0ZKbXR2dnhxdw?oc=5"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "usn",
-   "tag": "U.S. News",
-   "time": "Dec. 25",
-   "ts": 1798239279.0,
-   "auto": true,
-   "head": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "The Hill",
-     "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
-    ]
-   ],
-   "note": "Automatic headline, not checked by a person."
-  },
-  {
-   "sec": "az",
-   "tag": "Arizona",
-   "time": "Dec. 25",
-   "ts": 1798238685.0,
-   "auto": true,
-   "head": "Cactus Boys Varsity Basketball vs. Cortez",
-   "body": [
-    "Headline only. Open the link for the full story."
-   ],
-   "chips": [
-    [
-     "out",
-     "MaxPreps (via Google News)",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPajJtLURiWjRzdUxQX25qZkdxZDJTb0NBZThSaWVJTU5zU1laRklJZHFSYUwtcE5LVGNlWk1fUXFWY1Y0ck56elVOYTNhZWtFNUpYYllHbnAwLW1ac3lDZXRpTkJuV0VFZl9YZDViUUw1VnJBVm5FS2R1UFVSbm5OMkoyM24wNW92dUlQNHlBYUhvaGNYWjQyZGtBbHo1ZE9abDVRQnIxT3hpNk5waGR2cDZTU2hJTjdYZE9HRVhYcmxlc092LThF?oc=5"
     ]
    ],
    "note": "Automatic headline, not checked by a person."
